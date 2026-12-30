@@ -2,16 +2,36 @@
 
 ## Paper
 
-This repository accompanies the following paper, which was accepted for an
-oral presentation at the [Pacific Symposium on Biocomputing 2027 (PSB
-2027)](https://psb.stanford.edu/):
+This repository accompanies the following paper, published in the proceedings of
+the [Pacific Symposium on Biocomputing 2027 (PSB 2027)](https://psb.stanford.edu/),
+where it was accepted for an oral presentation:
 
 **Do AI chatbots find what experts would? Effects of model, user role, and
 sample size on study retrieval for medical questions**
 
+**Published version:** [PDF](http://psb.stanford.edu/psb-online/proceedings/psb27/liu_q.pdf),
+*Pacific Symposium on Biocomputing* 32:345–360 (2027)
+
+A [copy of the published paper](PSB2027_Liu_et_al.pdf) is included in this
+repository. © 2026 The Authors. Open Access chapter published by World Scientific
+Publishing Company and distributed under the terms of the
+[Creative Commons Attribution Non-Commercial (CC BY-NC) 4.0 License](https://creativecommons.org/licenses/by-nc/4.0/).
+
 **Preprint:** [arXiv:2608.13786](https://arxiv.org/abs/2608.13786)
 
-**Official publication:** Link will be added when available.
+### Citation
+
+```bibtex
+@inproceedings{liu2027chatbots,
+  title     = {Do {AI} Chatbots Find What Experts Would? Effects of Model, User Role,
+               and Sample Size on Study Retrieval for Medical Questions},
+  author    = {Liu, Qingfang and Jin, Qiao and Menke, Joe D. and Kahnt, Thorsten and Lu, Zhiyong},
+  booktitle = {Pacific Symposium on Biocomputing},
+  volume    = {32},
+  pages     = {345--360},
+  year      = {2027}
+}
+```
 
 **Authors:** Qingfang Liu<sup>1</sup>, Qiao Jin<sup>2</sup>, Joe D.
 Menke<sup>3</sup>, Thorsten Kahnt<sup>1</sup>, and Zhiyong Lu<sup>2,†</sup>
