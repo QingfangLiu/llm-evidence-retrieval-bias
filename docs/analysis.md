@@ -97,7 +97,7 @@ python3 scripts/classify_other_studies.py
 The script reads every row whose `ground_truth_status` is not `included` or
 `cochrane_excluded` from the 20 match tables, deduplicates them by review and
 `canonical_candidate` (699 clusters, 2,373 response-study mentions), and gives
-each cluster two independent labels:
+each cluster three independent labels:
 
 - `cochrane_status` collapses the per-review analyst statuses into how Cochrane
   saw the study: `cochrane_awaiting` and `cochrane_ongoing` are validated
@@ -111,6 +111,19 @@ each cluster two independent labels:
   (non-randomised study of interventions, including observational designs,
   case series, and single-arm studies), `not_primary_study`,
   `registration_or_protocol_only`, and `design_not_stated`.
+- `search_date_relation` compares the cluster's publication year with the
+  review's final search date (`before_search`, `same_year`, `after_search`,
+  `year_unknown`). The year is the earliest four-digit year in the cluster's
+  `reported_citation` strings or its `canonical_candidate` label
+  (`year_source = citation`, 452 clusters). The remaining 247 clusters carried
+  no year, so each was looked up and recorded in
+  `data/curation/other_study_publication_years.csv`: from the chatbot's own
+  response text when it stated a year (`response_text`), from PubMed by PMID or
+  title (`pubmed_pmid`, `pubmed_title`), or from a publication linked to the
+  cited registry ID (`pubmed_via_registry_id`); 29 registry-only trials have no
+  PubMed publication (`registry_only_no_pubmed`) and 33 could not be identified
+  well enough to date (`unknown`). Because only the year is compared, a study
+  dated in the search year is `same_year` rather than placed on either side.
 
 The artifacts:
 
@@ -121,19 +134,36 @@ The artifacts:
 - `data/curation/other_study_design_curation.csv` records the reviewed category
   for each distinct `design` string (300 strings), with a note where the
   decision was a judgment call.
+- `data/curation/other_study_publication_years.csv` records the looked-up
+  publication year, its source, and the evidence (PMID and title, or the
+  quoted response text) for every cluster without a cited year.
 - `data/analysis/other_study_classification.csv` lists every cluster with its
-  original status, both labels, and the number of response-study mentions.
+  original status, the three labels, the publication year and its source, and
+  the number of response-study mentions.
 - `data/analysis/other_study_category_counts.csv` cross-tabulates
   `cochrane_status` by `design_category` in long form, with `all` rows giving
   the design totals.
+- `data/analysis/other_study_search_date_counts.csv` adds
+  `search_date_relation` as a third dimension to the same cross-tabulation.
 
 The design category describes the study, not its eligibility. Nineteen of the
 20 reviews included only randomised trials (CD000510 and CD001452 also accepted
 quasi-randomised trials), so for those an `nrsi` label is a sufficient reason
 for the study to be absent from the review. CD015898 included non-randomised
-studies of interventions, so its `nrsi` clusters cannot be read that way. The
-script fails if a design string lacks a curation decision or a cluster carries
-more than one status or design string.
+studies of interventions, so its `nrsi` clusters cannot be read that way.
+Likewise `before_search` does not mean Cochrane missed the study: Cochrane
+lists only studies that reached full-text screening, so a pre-search study
+outside both lists was most likely rejected at title/abstract screening or
+never retrieved by the search strategy. In 13 of the 20 match tables
+`reported_citation` holds the analyst's cluster label rather than the
+chatbot's citation text, so a `citation` year there is the year the analyst
+put in the label; a cross-check against the response text found no
+disagreement that moves a cluster across the search date except
+`Karregat 2022 (FORTE)` in CD009532, where the label year is the protocol and
+the results report is 2025 (kept at 2022 under the earliest-report rule). The
+script fails if a design string lacks a curation decision, a cluster without a
+cited year lacks a lookup row, or a cluster carries more than one status or
+design string.
 
 ## Cross-review role consistency
 

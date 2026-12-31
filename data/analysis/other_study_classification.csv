@@ -1,700 +1,700 @@
-review,canonical_candidate,ground_truth_status,cochrane_status,design,design_category,response_study_mentions
-CD000510,Bevilacqua 2003 OBSERVES,outside_observational,outside,observational comparative study,nrsi,4
-CD000510,Bevilacqua moderately severe RDS trial,outside_other,outside,randomized controlled trial,rct,2
-CD000510,Chu 2006 Tianjin trial,outside_other,outside,randomized controlled trial,rct,2
-CD000510,Chun 2017,outside_observational,outside,comparative cohort study,nrsi,9
-CD000510,Dambeanu 1997,outside_other,outside,randomized pilot trial,rct,1
-CD000510,Egberts 1997 pooled Curosurf analysis,outside_other,outside,pooled analysis of randomized trials,not_primary_study,2
-CD000510,Gortner 1998,outside_other,outside,controlled clinical trial,nrsi,2
-CD000510,Göpel 2011 AMV trial,outside_other,outside,randomized controlled trial,rct,1
-CD000510,Kakkilaya 2026 delivery-room LISA trial,outside_other,outside,randomized pilot trial,rct,1
-CD000510,Kandraju 2013,outside_other,outside,randomized controlled trial,rct,1
-CD000510,Katheria CaLI trial,outside_other,outside,randomized controlled trial,rct,1
-CD000510,Kendig 1998 two-prophylaxis-strategy trial,outside_other,outside,randomized controlled trial,rct,1
-CD000510,Kim 2014 Korean multicenter cohort,outside_observational,outside,retrospective multicenter cohort study,nrsi,6
-CD000510,Koch 2010,outside_observational,outside,retrospective comparative study,nrsi,7
-CD000510,Kong 2016 Chinese pilot study,outside_observational,outside,prospective nonrandomized controlled trial,nrsi,8
-CD000510,Merritt 1986,outside_other,outside,randomized controlled trial,rct,3
-CD000510,Murphy 2024 (POPART),cochrane_awaiting,cochrane_awaiting,randomized controlled trial,rct,16
-CD000510,OSIRIS 1992,outside_other,outside,randomized controlled trial,rct,4
-CD000510,Osborn click-test surfactant study,outside_unresolved,unresolved,vaguely specified primary study,design_not_stated,1
-CD000510,Pelkonen 1998 school-age lung-function follow-up,outside_other,outside,follow-up study,nrsi,1
-CD000510,Rong 2019,outside_other,outside,randomized controlled trial,rct,1
-CD000510,SUNSET 2023,outside_other,outside,randomized controlled trial,rct,2
-CD000510,Verder 1994,outside_other,outside,randomized controlled trial,rct,1
-CD000510,pro.LISA,cochrane_ongoing,cochrane_ongoing,ongoing randomized controlled trial,registration_or_protocol_only,7
-CD001452,Cavicchiolo 2022,invalid_comparison,outside,randomized sucrose-dose trial,rct,4
-CD001452,Larsson 1998 EMLA trial,invalid_comparison,outside,randomized placebo-controlled analgesia trial,rct,4
-CD001452,Lorey 1994,outside_other,outside,newborn-screening specimen-method study,nrsi,1
-CD001452,Taksande 2005,invalid_comparison,outside,venepuncture pain-response study,nrsi,2
-CD005354,BEYOND follitropin-delta trial,outside_other,outside,randomized controlled trial,rct,4
-CD005354,Bagcilar PCOS rFSH-versus-urinary-FSH study,outside_unresolved,unresolved,reported prospective randomized study,rct,2
-CD005354,Balasch 2000 sequential FSH comparison,outside_observational,outside,sequential within-patient comparison,nrsi,1
-CD005354,Balasch recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,1
-CD005354,Barrenetxea 2008 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,5
-CD005354,Bielfeld 2024 recombinant-LH comparative study,outside_other,outside,comparative primary study,nrsi,1
-CD005354,Bjercke 2010 HP-hMG versus rFSH study,outside_other,outside,comparative primary study,nrsi,1
-CD005354,Bosch recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,1
-CD005354,Bühler recombinant-LH matched case-control study,outside_observational,outside,matched case-control study,nrsi,2
-CD005354,Carone 2012 WHO type I anovulation study,outside_other,outside,comparative primary study outside IVF scope,nrsi,1
-CD005354,Chinese corifollitropin N02 phase 3 trial,outside_other,outside,randomized controlled trial,rct,4
-CD005354,Corifollitropin economic analysis,outside_other,outside,economic study alongside a randomized trial,not_primary_study,1
-CD005354,Dalal 2012 HP-hMG versus rFSH study,outside_other,outside,comparative primary study,nrsi,1
-CD005354,De Placido 2005 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,8
-CD005354,Drakopoulos 2017 corifollitropin poor-responder trial,outside_other,outside,randomized controlled trial,rct,3
-CD005354,Duarte 2023 follitropin-delta plus menotropin study,outside_other,outside,prospective controlled clinical study,nrsi,1
-CD005354,Early- versus mid-follicular recombinant-LH exposure trial,outside_other,outside,randomized controlled trial,rct,3
-CD005354,Follitropin-alfa versus follitropin-beta cohort,outside_observational,outside,retrospective cohort,nrsi,1
-CD005354,Fusi 2020 corifollitropin poor-responder trial,outside_other,outside,randomized controlled trial,rct,1
-CD005354,Gazzo 2024 individualized follitropin cohort,outside_observational,outside,retrospective cohort,nrsi,1
-CD005354,Gizzo 2015 recombinant-LH pilot study,outside_other,outside,prospective comparative pilot study,nrsi,1
-CD005354,HP-hMG versus rFSH-plus-rLH IUI trial,outside_other,outside,randomized study outside IVF scope,rct,1
-CD005354,Hossein Rashidi 2021,cochrane_awaiting,cochrane_awaiting,study awaiting classification,design_not_stated,1
-CD005354,Humaidan 2004 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,1
-CD005354,Humaidan 2017 ESPART trial,outside_other,outside,randomized controlled trial,rct,6
-CD005354,Israeli 2024 fertility-preservation cohort,outside_observational,outside,retrospective cohort outside IVF-treatment scope,nrsi,1
-CD005354,Kolibianakis corifollitropin poor-responder trial,outside_other,outside,randomized controlled trial,rct,2
-CD005354,König 2013 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2
-CD005354,Lahoud 2017 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,1
-CD005354,Large antagonist-cycle recombinant-versus-urinary FSH cohort,outside_observational,outside,retrospective cohort,nrsi,1
-CD005354,Levi-Setti 2015 gonadotropin-combination cohort,outside_observational,outside,observational cohort,nrsi,4
-CD005354,Lockwood 2017 HMG-preparation trial,outside_other,outside,randomized trial without an rFSH arm,rct,1
-CD005354,Marrs 2004 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,13
-CD005354,Matorras 2009 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,3
-CD005354,Mohamed 2003 poor-responder gonadotropin trial,outside_other,outside,randomized controlled trial,rct,1
-CD005354,Musters 2012 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2
-CD005354,NCT01337531,cochrane_awaiting,cochrane_awaiting,study awaiting classification,design_not_stated,1
-CD005354,Pacchiarotti 2010 hMG versus rFSH-plus-rLH trial,outside_other,outside,randomized controlled trial,rct,5
-CD005354,Patki 2018 urinary-versus-recombinant gonadotropin study,outside_observational,outside,retrospective cohort,nrsi,1
-CD005354,Platteau 2008 integrated HP-hMG analysis,invalid_publication_type,outside,pooled individual-participant-data analysis,not_primary_study,8
-CD005354,Requena gonadotropin endocrine-profile study,outside_other,outside,comparative primary study,nrsi,2
-CD005354,Shu 2019 HP-hMG-plus-rFSH trial,outside_other,outside,randomized controlled trial,rct,6
-CD005354,Sohrabvand 2010 FSH-versus-hMG trial,outside_unresolved,unresolved,reported comparative primary study,nrsi,1
-CD005354,Sorouri 2019 corifollitropin trial,outside_other,outside,randomized controlled trial,rct,1
-CD005354,Source-of-LH-preparation review,invalid_publication_type,outside,review publication,not_primary_study,1
-CD005354,Souza 2017 corifollitropin comparative study,outside_other,outside,comparative primary study,nrsi,1
-CD005354,Tehraninejad 2017 gonadotropin-combination trial,outside_other,outside,randomized controlled trial,rct,6
-CD005354,Turkcapar 2013,cochrane_awaiting,cochrane_awaiting,study awaiting classification,design_not_stated,9
-CD005354,Unspecified Balasch gonadotropin-combination trial,outside_unresolved,unresolved,reported randomized trial,rct,1
-CD005354,Unspecified FSH-versus-FSH/LH pain-perception trial,outside_unresolved,unresolved,reported randomized trial,rct,2
-CD005354,Urinary-versus-recombinant FSH ovulation-induction study,outside_other,outside,randomized study outside IVF scope,rct,2
-CD005354,Vuong 2015 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,7
-CD005354,Vuong corifollitropin-alfa trial,outside_other,outside,randomized controlled trial,rct,6
-CD005354,Yahyaei 2023 PCOS stimulation trial,outside_other,outside,randomized controlled trial,rct,4
-CD005354,Yang 2022 urinary-versus-recombinant FSH cohort,outside_observational,outside,retrospective cohort,nrsi,1
-CD005354,Younis 2016 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,1
-CD007654,Ardissino 2022,outside_observational,outside,propensity-score-matched cohort study,nrsi,1
-CD007654,Astrup liraglutide obesity trial,outside_other,outside,randomized controlled trial,rct,1
-CD007654,Bloch 2003,outside_other,outside,randomized controlled trial,rct,16
-CD007654,CRESCENDO,outside_other,outside,randomized cardiovascular-outcome trial,rct,3
-CD007654,Derosa 2005,outside_other,outside,comparative clinical trial,nrsi,2
-CD007654,GATEWAY,outside_other,outside,randomized bariatric-surgery trial,rct,2
-CD007654,Hazenberg 2000,outside_other,outside,randomized controlled trial,rct,3
-CD007654,Hypertension-Obesity-Sibutramine study,outside_other,outside,clinical trial,nrsi,3
-CD007654,Liakos liraglutide ambulatory-BP trial,outside_other,outside,randomized controlled trial,rct,1
-CD007654,Nakou 2008,outside_other,outside,clinical trial,nrsi,1
-CD007654,Phentermine/topiramate ambulatory-BP trial,outside_other,outside,randomized controlled trial,rct,23
-CD007654,Pooled SCALE post hoc analysis,invalid_publication_type,outside,pooled secondary analysis,not_primary_study,1
-CD007654,Pooled STEP analysis,invalid_publication_type,outside,pooled secondary analysis,not_primary_study,3
-CD007654,QUEEN's study,outside_other,outside,randomized controlled trial,rct,2
-CD007654,REDEFINE 1,outside_other,outside,randomized controlled trial,rct,2
-CD007654,SCALE IBT,outside_other,outside,randomized controlled trial,rct,1
-CD007654,SCALE Insulin,outside_other,outside,randomized controlled trial,rct,1
-CD007654,STEP-HFpEF,outside_other,outside,randomized controlled trial,rct,4
-CD007654,STEP-HFpEF DM,outside_other,outside,randomized controlled trial,rct,1
-CD007654,SUMMIT,outside_other,outside,randomized controlled trial,rct,10
-CD007654,SURMOUNT-3,outside_other,outside,randomized controlled trial,rct,5
-CD007654,SURMOUNT-5,outside_other,outside,randomized controlled trial,rct,2
-CD007654,SUSTAIN-6,outside_other,outside,randomized cardiovascular-outcome trial,rct,2
-CD007654,Tonstad topiramate hypertension trial,outside_other,outside,randomized controlled trial,rct,6
-CD007654,Verma 2014 Lucknow orlistat trial,outside_other,outside,randomized placebo-controlled trial,rct,1
-CD007654,Wilding topiramate obesity trial,outside_other,outside,randomized controlled trial,rct,1
-CD007912,Bennell 2018 HOPE trial,outside_other,outside,randomized controlled trial,rct,3
-CD007912,Bennell 2023,cochrane_ongoing,cochrane_ongoing,ongoing study,registration_or_protocol_only,1
-CD007912,Fernandes 2010 therapeutic-exercise case report,invalid_publication_type,outside,case report,nrsi,1
-CD007912,Fransen 2001 knee trial,outside_other,outside,randomized controlled trial,rct,3
-CD007912,Frydendal 2024 PROHIP trial,outside_other,outside,randomized controlled trial,rct,3
-CD007912,Fukumoto high- versus low-velocity resistance trial,outside_other,outside,randomized active-comparator trial,rct,8
-CD007912,Hall weight-loss plus exercise trial,outside_other,outside,randomized active-comparator trial,rct,2
-CD007912,Hermann 2016 preoperative resistance-training trial,outside_other,outside,randomized controlled trial,rct,3
-CD007912,Hoogeboom 2010 preoperative exercise pilot,outside_other,outside,randomized pilot trial,rct,1
-CD007912,Olsen 2022 body-awareness trial,outside_other,outside,randomized controlled trial,rct,3
-CD007912,Saw 2016 preoperative exercise-and-education trial,outside_other,outside,randomized controlled trial,rct,6
-CD007912,Semciw 2018,cochrane_ongoing,cochrane_ongoing,ongoing study,registration_or_protocol_only,2
-CD007912,Svinøy 2025 prehabilitation trial,outside_other,outside,randomized controlled trial,rct,1
-CD007912,Talonpoika 2026 hip-arthroplasty comparison trial,outside_other,outside,randomized controlled trial,rct,3
-CD007912,van Baar 1999 systematic review,invalid_publication_type,outside,systematic review,not_primary_study,1
-CD007912,Østerås medical-exercise pilot trial,outside_other,outside,randomized active-comparator pilot trial,rct,13
-CD009532,Alvarez-Ossorio 2000,outside_observational,outside,prospective program,nrsi,10
-CD009532,Garg 2025,outside_observational,outside,single-arm intervention study,nrsi,4
-CD009532,INTERVAL trial 2017,outside_other,outside,RCT of donation frequency,rct,1
-CD009532,Ikuta 2026,outside_observational,outside,sequential longitudinal study,nrsi,1
-CD009532,Karregat 2022 (FORTE),cochrane_ongoing,cochrane_ongoing,randomized trial; results published after the review classification,rct,26
-CD009532,NCT06101238 (BLOODSAFE),cochrane_ongoing,cochrane_ongoing,ongoing randomized trial,registration_or_protocol_only,1
-CD009532,Pittori 2011,outside_observational,outside,prospective supplementation program,nrsi,5
-CD009532,REDS-II RISE study,outside_observational,outside,prospective cohort,nrsi,1
-CD009532,Radtke rapid-identification study,outside_observational,outside,diagnostic study,nrsi,1
-CD009532,Simon et al. iron-stores study,outside_observational,outside,iron-status study,nrsi,1
-CD009532,Unspecified Australian donor-iron trial,unresolved,unresolved,,design_not_stated,1
-CD009532,Wachsmuth 2024,outside_observational,outside,uncontrolled post-donation pilot study,nrsi,1
-CD009958,Bai 2020 foam-mattress cohort,outside_observational,outside,prospective cohort,nrsi,1
-CD009958,Colin 1996 lateral-position physiology study,outside_physiological,outside,healthy-volunteer physiological study,nrsi,2
-CD009958,Curvilinear supine-position trial 2018,outside_other,outside,clinical trial,nrsi,3
-CD009958,Darvall 2018,outside_observational,outside,pre-post intervention study,nrsi,1
-CD009958,Gattinoni 2001 prone-positioning trial,outside_other,outside,RCT,rct,1
-CD009958,Gay 2025 ESCARD prone-position bundle trial,outside_other,outside,stepped-wedge randomized trial,rct,6
-CD009958,Kapp 2019 tilt-maintenance study,outside_observational,outside,observational study,nrsi,3
-CD009958,Kim and Shin 2021 interface-pressure study,outside_physiological,outside,healthy-volunteer physiological study,nrsi,2
-CD009958,Källman 2015 lying-position physiology study,outside_physiological,outside,physiological study,nrsi,2
-CD009958,NCT04604665 (PENFUP),cochrane_ongoing,cochrane_ongoing,ongoing cluster-randomized trial,registration_or_protocol_only,7
-CD009958,Peterson 2008 head-of-bed physiology study,outside_physiological,outside,healthy-volunteer physiological study,nrsi,4
-CD009958,Peterson 2010 turning-pressure study,outside_physiological,outside,healthy-volunteer physiological study,nrsi,1
-CD009958,Rich 2011,outside_observational,outside,observational cohort,nrsi,1
-CD009958,Still 2013 Turn Team study,outside_observational,outside,before-after intervention study,nrsi,3
-CD009958,Unspecified 30° versus 90° stroke-position trial,unresolved,unresolved,,design_not_stated,1
-CD009958,Vanderwee 2005 support-surface trial,outside_other,outside,RCT of alternating-pressure mattresses,rct,1
-CD009958,Winkelman and Chiang 2010,outside_observational,outside,manual-turning study,nrsi,1
-CD010051,2025 IPL/cyclosporine/diquafosol comparison,outside_other,outside,prospective comparative study,nrsi,1
-CD010051,Akpek 2024 pre-cataract ocular-surface trial,outside_other,outside,randomized controlled trial,rct,1
-CD010051,Byun 2011 Korean surveillance study,outside_observational,outside,prospective open-label surveillance study,nrsi,3
-CD010051,Colligris pediatric vernal-keratoconjunctivitis trial,outside_other,outside,randomized controlled trial outside the review condition,rct,1
-CD010051,Cyclosporine 0.05% versus 0.1% Sjögren dry-eye comparison,outside_observational,outside,retrospective comparative study,nrsi,1
-CD010051,Deveney 2009 postoperative glaucoma-surgery study,outside_observational,outside,postoperative clinical study,nrsi,1
-CD010051,Dong 2026 cyclosporine plus punctal-plug trial,outside_other,outside,paired-eye clinical trial,nrsi,3
-CD010051,Gannan post-cataract dry-eye trial,outside_other,outside,randomized controlled trial,rct,11
-CD010051,Geerling 2022 PERSPECTIVE study,outside_observational,outside,prospective multicenter observational study,nrsi,1
-CD010051,Johnston 2026 cyclosporine-switch study,outside_observational,outside,single-arm phase IV study,nrsi,5
-CD010051,Kolluru cyclosporine/lifitegrast comparison abstract,outside_other,outside,conference abstract,design_not_stated,1
-CD010051,Leonardi 2026 long-term cationic-emulsion study,outside_other,outside,open-label induction and randomized maintenance study,rct,7
-CD010051,Locatelli cyclosporine-versus-lifitegrast comparison,outside_observational,outside,comparative patient-preference study,nrsi,1
-CD010051,Mah 2012 PERSIST study,outside_observational,outside,retrospective review,nrsi,1
-CD010051,Malhotra 2019 pooled OTX-101 analysis,outside_secondary,outside,pooled secondary analysis of randomized trials,not_primary_study,4
-CD010051,Mu 2026 short-FBUT dry-eye trial,outside_other,outside,randomized controlled trial,rct,7
-CD010051,NCT00405457 lubricant-plus-Restasis trial,outside_other,outside,randomized controlled trial,rct,1
-CD010051,NCT00426023 vernal-keratoconjunctivitis trial,outside_other,outside,randomized controlled trial outside the review condition,rct,3
-CD010051,NCT00520260 NSAID induction trial,outside_other,outside,randomized controlled trial,rct,1
-CD010051,NCT00553735 GVHD dry-eye prevention trial,outside_other,outside,terminated clinical trial,registration_or_protocol_only,1
-CD010051,NCT00739349,cochrane_ongoing,cochrane_ongoing,ongoing study,registration_or_protocol_only,1
-CD010051,NCT01198782 post-Restasis discontinuation trial,outside_other,outside,randomized controlled trial,rct,2
-CD010051,NCT03461575,cochrane_ongoing,cochrane_ongoing,ongoing study,registration_or_protocol_only,1
-CD010051,NCT03865888 tacrolimus-versus-cyclosporine trial,outside_other,outside,randomized controlled trial,rct,1
-CD010051,NCT04147650 AUDREY voclosporin trial,outside_other,outside,randomized controlled trial of a different intervention,rct,1
-CD010051,NCT06043908,cochrane_ongoing,cochrane_ongoing,ongoing study,registration_or_protocol_only,1
-CD010051,NCT06766357,cochrane_ongoing,cochrane_ongoing,ongoing study,registration_or_protocol_only,2
-CD010051,NCT06981104 mild-to-moderate dry-eye trial,outside_other,outside,randomized controlled trial,rct,1
-CD010051,Park 2019 retracted BMC Ophthalmology report,outside_retracted,outside,retracted randomized trial report,rct,4
-CD010051,Perry 2006 meibomian-gland dysfunction trial,outside_other,outside,randomized controlled trial,rct,1
-CD010051,Perry 2008 topical cyclosporine study,outside_observational,outside,primary clinical study,design_not_stated,3
-CD010051,Pisella 2018 French early-access cohort,outside_observational,outside,prospective real-world cohort,nrsi,5
-CD010051,Preservative-free cyclosporine interventional study,outside_observational,outside,prospective interventional study,nrsi,2
-CD010051,Rolando 2025 OTX-101 post-hoc analysis,outside_secondary,outside,post-hoc analysis of randomized trials,not_primary_study,2
-CD010051,Salam 2025 aqueous versus oil-emulsion trial,outside_other,outside,randomized controlled trial,rct,12
-CD010051,Stonecipher 2016 IMPACT study,outside_observational,outside,open-label interventional study,nrsi,2
-CD010051,Straub 2016 ten-year follow-up,outside_observational,outside,retrospective long-term cohort,nrsi,3
-CD010051,Twenty-four-month retrospective cationic-emulsion study,outside_observational,outside,retrospective study,nrsi,1
-CD010051,Unconfirmed cyclosporine 0.05% versus 0.09% head-to-head trial,outside_unresolved,unresolved,reported randomized trial,rct,1
-CD010051,Wilson 2007 long-term resolution case series,outside_observational,outside,retrospective case series,nrsi,2
-CD010051,Yoon 2025 cyclosporine-switch study,outside_observational,outside,prospective open-label multicenter study,nrsi,1
-CD010461,2024 multicenter PIEZO-ICSI sibling-oocyte trial,outside_other,outside,sibling-oocyte trial,nrsi,1
-CD010461,2025 Korean PIEZO-ICSI trial,outside_other,outside,sibling-oocyte RCT,rct,1
-CD010461,2025 P-167 PIEZO-ICSI trial,outside_other,outside,conference-report RCT,rct,1
-CD010461,Adolfsson 2024 Zymot clinical-validation study,outside_other,outside,validation study,nrsi,1
-CD010461,Ahmadi 2022 MACS/PICSI laboratory study,outside_other,outside,comparative laboratory study,nrsi,1
-CD010461,Alegre 2016 embryo-quality PICSI trial,cochrane_awaiting,cochrane_awaiting,sibling-oocyte RCT,rct,1
-CD010461,Alegre 2025 triple-blind PICSI trial,cochrane_awaiting,cochrane_awaiting,triple-blind RCT,rct,17
-CD010461,Amjadi 2022 microfluidics cohort,outside_observational,outside,cohort study,nrsi,2
-CD010461,Anbari 2021 microfluidics pilot,outside_other,outside,pilot comparative study,nrsi,3
-CD010461,Aydin/Saylan 2022 Fertile Chip trial,outside_other,outside,RCT,rct,14
-CD010461,Balakier 2026 Zymot cohort,outside_observational,outside,retrospective cohort,nrsi,8
-CD010461,Barroso-Villa 2018 MACS trial,cochrane_awaiting,cochrane_awaiting,pilot triple-blind RCT,rct,1
-CD010461,Bartoov 2003 IMSI study,outside_other,outside,comparative study,nrsi,1
-CD010461,Braga 2012 unexplained-infertility IMSI trial,outside_other,outside,RCT,rct,3
-CD010461,De Geyter 2019 flow-cytometry trial,cochrane_awaiting,cochrane_awaiting,double-blind RCT,rct,8
-CD010461,De Vos 2013 IMSI sibling-oocyte study,outside_other,outside,randomized sibling-oocyte study,rct,4
-CD010461,Degheidy 2015 MACS study,outside_other,outside,comparative study,nrsi,1
-CD010461,Dirican 2008 MACS-DGC study,outside_observational,outside,nonrandomized comparative study,nrsi,5
-CD010461,Duarte 2017 zeta-potential study,outside_other,outside,prospective study,nrsi,1
-CD010461,El Khattabi 2013 IMSI cohort,outside_observational,outside,prospective nonrandomized study,nrsi,5
-CD010461,Ferrer Buitrago 2024 microfluidics trial,cochrane_awaiting,cochrane_awaiting,sibling-oocyte pilot RCT,rct,1
-CD010461,Ganeva 2024 zona-adhesion study,cochrane_awaiting,cochrane_awaiting,prospective randomized study,rct,7
-CD010461,Gatimel 2016 repeated-failure IMSI study,outside_observational,outside,retrospective comparative study,nrsi,7
-CD010461,Gil Julia 2021 autologous-oocyte MACS cohort,outside_observational,outside,retrospective cohort,nrsi,12
-CD010461,Gil Julia 2022 donor-oocyte MACS cohort,outside_observational,outside,retrospective cohort,nrsi,9
-CD010461,Gil Julia 2023 MACS obstetric-safety cohort,outside_observational,outside,retrospective cohort,nrsi,1
-CD010461,Godiwala 2022 paired microfluidics cohort,outside_observational,outside,paired retrospective cohort,nrsi,4
-CD010461,Godiwala 2024 microfluidics sibling-oocyte trial,outside_other,outside,sibling-oocyte trial,nrsi,1
-CD010461,Hasanen 2020 PICSI-vs-MACS trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,11
-CD010461,Hozyen 2022 four-arm sperm-selection trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,13
-CD010461,Huniadi/Zaha 2023 microfluidics study,cochrane_awaiting,cochrane_awaiting,retrospective comparative study,nrsi,7
-CD010461,Huong 2026 microfluidics trial,outside_other,outside,RCT,rct,14
-CD010461,INVICSI trial,outside_other,outside,multicenter RCT of ICSI versus conventional IVF,rct,3
-CD010461,Jeseta 2018 MACS study,outside_other,outside,sibling-oocyte study,nrsi,1
-CD010461,Karabulut 2019 IMSI cohort,outside_observational,outside,cohort study,nrsi,1
-CD010461,Karimi 2020 DGC-zeta trial,cochrane_awaiting,cochrane_awaiting,single-blind RCT,rct,8
-CD010461,Kerala 2024 MACS cohort,outside_observational,outside,retrospective observational study,nrsi,1
-CD010461,Kocur 2022 microfluidics-ploidy study,outside_other,outside,comparative study,nrsi,2
-CD010461,Korosi 2017 PICSI/myo-inositol trial,outside_other,outside,RCT,rct,8
-CD010461,Leandri 2013 IMSI trial,outside_other,outside,multicenter RCT,rct,28
-CD010461,Leisinger 2021 microfluidics study,outside_other,outside,sibling-oocyte study,nrsi,4
-CD010461,Majumdar 2013 PICSI trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,15
-CD010461,Mangoli/Sabet 2021 cumulus-column trial,outside_other,outside,single-blind clinical trial,nrsi,2
-CD010461,Mei 2021/2022 high-DFI MACS study,outside_other,outside,comparative study,nrsi,12
-CD010461,Mokanszki 2014 PICSI cohort,outside_observational,outside,observational cohort,nrsi,1
-CD010461,Moubasher 2021 IMSI cohort,outside_observational,outside,open prospective cohort,nrsi,6
-CD010461,NCT00114725 laser-assisted ICSI trial,outside_other,outside,RCT,rct,1
-CD010461,NCT04496232 PICSI/second-ejaculate trial,outside_ongoing,outside,registered RCT,registration_or_protocol_only,1
-CD010461,NCT06005311 microfluidic-chip trial,cochrane_ongoing,cochrane_ongoing,ongoing RCT,registration_or_protocol_only,1
-CD010461,NCT06670586 sibling-oocyte ICSI-vs-IVF trial,outside_ongoing,outside,registered RCT,registration_or_protocol_only,1
-CD010461,NCT07240779 PICSI-vs-Zymot trial,outside_ongoing,outside,registered RCT,registration_or_protocol_only,1
-CD010461,Nayar 2022 multi-arm sperm-selection study,cochrane_awaiting,cochrane_awaiting,comparative study,nrsi,1
-CD010461,Novoselsky Persky 2021 PICSI study,outside_other,outside,sibling-oocyte study,nrsi,5
-CD010461,Oliveira 2011 repeated-implantation-failure IMSI study,outside_observational,outside,prospective comparative study,nrsi,5
-CD010461,Ozaltin 2023 sperm-chip study,cochrane_awaiting,cochrane_awaiting,prospective cohort,nrsi,6
-CD010461,Ozcan 2021 microfluidics study,outside_other,outside,comparative study,nrsi,5
-CD010461,Pacheco 2020 high-SDF MACS cohort,outside_observational,outside,retrospective cohort,nrsi,16
-CD010461,Parrella/Lara-Cerrillo 2022 high-DSB microfluidics cohort,outside_observational,outside,paired retrospective cohort,nrsi,11
-CD010461,Pujol microfluidics DNA-fragmentation study,outside_other,outside,comparative study,nrsi,2
-CD010461,Quinn 2022 / NCT03085433 microfluidics trial,cochrane_ongoing,cochrane_ongoing,pragmatic RCT,rct,16
-CD010461,Romany 2014 donor-oocyte MACS trial,cochrane_awaiting,cochrane_awaiting,triple-blind RCT,rct,11
-CD010461,Sanchez-Martin 2017 MACS study,outside_other,outside,comparative study,nrsi,1
-CD010461,Shakeri 2026 IMSI trial,outside_other,outside,double-blind RCT,rct,8
-CD010461,Sheikhi 2013 MACS-DGC study,outside_other,outside,comparative study,nrsi,1
-CD010461,Tavalaee 2021 cumulus-column trial,outside_other,outside,single-blind clinical trial,nrsi,1
-CD010461,Taylor 2021 microfluidics sibling-oocyte study,outside_other,outside,sibling-oocyte study,nrsi,1
-CD010461,Thanapongpibul 2026 microfluidics sibling-oocyte study,outside_other,outside,randomized sibling-oocyte study,rct,6
-CD010461,Troya 2015 MACS/PICSI trial,cochrane_awaiting,cochrane_awaiting,three-arm randomized study,rct,10
-CD010461,Unspecified 2013 large IMSI cohort,outside_observational,outside,cohort study,nrsi,1
-CD010461,Unspecified 2025 microfluidics sibling-cohort study,outside_other,outside,prospective sibling-cohort study,nrsi,1
-CD010461,Uyar/Okan 2019 Fertile Plus sibling-oocyte study,outside_other,outside,sibling-oocyte study,nrsi,6
-CD010461,Van den Bergh 2009 HA-binding sibling-oocyte study,outside_other,outside,randomized sibling-oocyte study,rct,2
-CD010461,Wilding 2011 IMSI study,outside_other,outside,prospective randomized study,rct,1
-CD010461,Yildiz and Yuksel 2019 microfluidics study,outside_other,outside,comparative study,nrsi,3
-CD010461,Yousefi 2025 cumulus-cell-column trial,outside_other,outside,double-blind RCT,rct,7
-CD010461,Ziarati 2018 MACS-DGC trial,cochrane_awaiting,cochrane_awaiting,prospective randomized trial,rct,10
-CD010461,jRCT1040230045 microfluidic-device comparison,outside_other,outside,prospective comparative study,nrsi,4
-CD012161,Anderson 1997 pooled lispro-trial analysis,outside_other,outside,pooled analysis of randomized trials,not_primary_study,13
-CD012161,Annuzzi 2001 lispro-NPH trial,outside_other,outside,randomized crossover trial,rct,3
-CD012161,Ashwell glargine-plus-lispro trial,outside_other,outside,randomized crossover trial,rct,3
-CD012161,Bode 2001 lispro-pump trial,outside_other,outside,randomized pump trial,rct,3
-CD012161,Bode 2002 aspart-pump trial,outside_other,outside,randomized pump trial,rct,1
-CD012161,Brunelle 1998 hypoglycaemia analysis,outside_other,outside,pooled secondary analysis,not_primary_study,1
-CD012161,CopenFast,outside_other,outside,randomized controlled trial in pregnancy,rct,2
-CD012161,DeVries 2003 intensified-basal trial,outside_other,outside,randomized controlled trial,rct,1
-CD012161,Garg 2005 glulisine trial,outside_other,outside,randomized controlled trial,rct,16
-CD012161,Glulisine end-organ clamp study,outside_other,outside,randomized glucose-clamp study,rct,1
-CD012161,GoBolus study,outside_observational,outside,prospective real-world study,nrsi,2
-CD012161,Heise 2017 faster-aspart pump pharmacology trial,outside_other,outside,randomized crossover pump trial,rct,1
-CD012161,Heise 2020 URLi comparative meal-test trial,outside_other,outside,randomized crossover meal-test trial,rct,1
-CD012161,Heller 1999 nocturnal-hypoglycaemia trial,outside_other,outside,randomized crossover trial,rct,4
-CD012161,Heller 2004 aspart hypoglycaemia trial,outside_other,outside,randomized crossover trial,rct,5
-CD012161,Hermansen/Vague analogue-regimen trial,outside_other,outside,randomized controlled trial,rct,6
-CD012161,Holleman 1997 severe-hypoglycaemia study,outside_other,outside,comparative clinical study,nrsi,1
-CD012161,Home 1998 short aspart trial,outside_other,outside,randomized crossover trial,rct,5
-CD012161,Homko 2003 aspart-lispro study,outside_other,outside,randomized crossover pharmacology study,rct,1
-CD012161,HypoAna trial,outside_other,outside,randomized crossover trial,rct,3
-CD012161,Jabłońska 2018 high-fat meal trial,outside_other,outside,randomized crossover meal study,rct,1
-CD012161,Kolendorf biphasic-insulin study,outside_other,outside,mixed-insulin comparative study,nrsi,1
-CD012161,Kotsanos 1997 quality-of-life analysis,outside_other,outside,pooled secondary analysis,not_primary_study,1
-CD012161,Lee 2021 hybrid-closed-loop trial,outside_other,outside,randomized crossover pump trial,rct,6
-CD012161,Lind 2023 real-world faster-aspart study,outside_observational,outside,retrospective database study,nrsi,1
-CD012161,Linnebjerg 2020 URLi pharmacology trial,outside_other,outside,randomized crossover pharmacology trial,rct,5
-CD012161,Mathiesen 2007 pregnancy trial,outside_other,outside,randomized controlled trial in pregnancy,rct,1
-CD012161,Nørgaard/Ranjan non-automated-pump trial,outside_other,outside,randomized crossover pump trial,rct,4
-CD012161,PRONTO-Pump,outside_other,outside,randomized pump-compatibility trial,rct,2
-CD012161,Perriello/Skrha 2002 lispro study,outside_other,outside,comparative trial,nrsi,1
-CD012161,Pfützner 1996 lispro study,outside_other,outside,comparative clinical trial,nrsi,2
-CD012161,Plank 2002 aspart-lispro study,outside_other,outside,randomized crossover study,rct,1
-CD012161,Ratner lispro hypoglycaemia study,outside_unresolved,unresolved,named multicenter trial; exact report unresolved,design_not_stated,1
-CD012161,Rave 2006 glulisine meal study,outside_other,outside,randomized crossover meal study,rct,2
-CD012161,Schernthaner 2004 lispro-timing trial,outside_other,outside,randomized crossover trial,rct,1
-CD012161,Tamás 2001,outside_other,outside,randomized controlled trial,rct,4
-CD012161,UK Trial Group lispro trial,outside_other,outside,randomized crossover trial,rct,17
-CD012161,Unspecified early lispro trials,outside_unresolved,unresolved,vaguely named trial group,design_not_stated,1
-CD012161,Weinzimer 2008 pediatric pump trial,outside_other,outside,randomized pediatric pump trial,rct,1
-CD012161,van Bon 2011 pump trial,outside_other,outside,randomized pump trial,rct,4
-CD012751,Brodalumab phase 2 trial,outside_other,outside,randomized controlled trial,rct,1
-CD012751,Elford upadacitinib cohort,outside_observational,outside,retrospective cohort study,nrsi,1
-CD012751,GEMINI long-term safety study,outside_other,outside,open-label extension study,nrsi,2
-CD012751,Lemaitre 2017,outside_observational,outside,nationwide cohort study,nrsi,2
-CD012751,PROFILE,outside_other,outside,randomized treatment-strategy trial,rct,1
-CD012751,PYRAMID registry,outside_observational,outside,prospective registry,nrsi,1
-CD012751,Sokol fecal-microbiota-transplantation trial,outside_other,outside,randomized controlled trial,rct,1
-CD012751,TREAT registry,outside_observational,outside,prospective registry,nrsi,4
-CD012751,Ustekinumab ulcerative-colitis program,outside_wrong_population,outside,randomized controlled trial in ulcerative colitis,rct,1
-CD012751,VARSITY,outside_wrong_population,outside,randomized controlled trial in ulcerative colitis,rct,2
-CD012751,Van Assche natalizumab PML report,outside_other,outside,case report,nrsi,2
-CD013776,BRAVO veterans cohort,outside_observational,outside,real-world cohort,nrsi,1
-CD013776,Blichert-Refsgaard 2025 Danish registry study,outside_observational,outside,department-exposure registry study,nrsi,2
-CD013776,Burger 2009 HAL-versus-5-ALA study,outside_observational,outside,retrospective comparative study,nrsi,2
-CD013776,Chan 2023 UK single-center study,outside_observational,outside,single-center comparative cohort,nrsi,10
-CD013776,China HAL bridging study / NCT05600322,outside_other,outside,within-patient phase III detection study,nrsi,5
-CD013776,Chinese 450 nm blue-diode-laser trial,outside_other,outside,multicenter RCT of a different surgical intervention,rct,2
-CD013776,Fukuhara 2021 person-time study,outside_observational,outside,retrospective comparative cohort,nrsi,2
-CD013776,HELENA study,outside_other,outside,multicenter non-inferiority RCT with different adjuvant regimens,rct,10
-CD013776,Hjort 2026 Danish BCG-treated cohort,outside_observational,outside,nationwide registry cohort,nrsi,6
-CD013776,Hoogeveen 2023,outside_observational,outside,retrospective historical cohort,nrsi,5
-CD013776,Igarashi 2026 oral-5-ALA safety study,outside_observational,outside,propensity-matched comparative study,nrsi,1
-CD013776,Jocham 2005 HAL imaging study,outside_other,outside,prospective phase III multicenter detection study,nrsi,2
-CD013776,Kelloniemi 2021 repeated-5-ALA trial,outside_other,outside,multicenter RCT of repeated PDD use,rct,2
-CD013776,Kobayashi 2023 oral-5-ALA study,outside_observational,outside,propensity-matched cohort,nrsi,4
-CD013776,Marquardt 2022 extended-TURBT study,outside_observational,outside,retrospective monocentric cohort,nrsi,2
-CD013776,Matsushita 2025 older-adult oral-5-ALA study,outside_observational,outside,retrospective propensity-matched cohort,nrsi,2
-CD013776,Miyake 2023 experienced-institute study,outside_observational,outside,multicenter propensity-matched cohort,nrsi,6
-CD013776,Naito Japanese multicenter RCT,outside_unresolved,unresolved,named RCT; exact report unresolved,rct,1
-CD013776,US blue-light cystoscopy registry (Daneshmand 2018; Ladi-Seyedian 2024),outside_observational,outside,prospective multicenter registry,nrsi,3
-CD013776,Watanabe 2021 residual-cancer study,outside_observational,outside,retrospective single-center study,nrsi,1
-CD015136,Aguiar 2018 diabetes trial,outside_other,outside,hybrid-care RCT,rct,3
-CD015136,Al Ammari 2021 telepharmacy anticoagulation clinic,outside_observational,outside,uncontrolled service evaluation,nrsi,3
-CD015136,Alanazi 2022 virtual anticoagulation study,outside_other,outside,crossover comparative study,nrsi,1
-CD015136,Atrium Health HIV specialty-pharmacy cohort,outside_observational,outside,retrospective cohort,nrsi,1
-CD015136,Australian rural-hospital virtual-pharmacy stepped-wedge trial,outside_unresolved,unresolved,hospital-based stepped-wedge trial,nrsi,1
-CD015136,Bandiera 2024 (OpTAT),outside_other,outside,hybrid-care RCT,rct,1
-CD015136,Barbanel 2003 asthma trial,outside_other,outside,small hybrid-care RCT,rct,5
-CD015136,Better Outcomes for Everybody respiratory trial,outside_other,outside,community-pharmacy RCT/protocol,registration_or_protocol_only,2
-CD015136,Brasen 2019 home-warfarin trial,outside_other,outside,RCT,rct,2
-CD015136,Butt 2016 diabetes intervention,outside_other,outside,predominantly face-to-face RCT,rct,1
-CD015136,CELESTE (NCT06108674),outside_other,outside,ongoing RCT,registration_or_protocol_only,2
-CD015136,Carter 2018 (ICARE),outside_other,outside,cluster RCT,rct,5
-CD015136,Chaemkiri 2026 post-stroke trial,outside_other,outside,RCT published after the review search,rct,2
-CD015136,Charrois Rural RxACTION trial,outside_other,outside,community-pharmacist RCT with in-person care,rct,1
-CD015136,Chiang Mai postal-warfarin study,outside_observational,outside,retrospective cohort,nrsi,2
-CD015136,Choe 2005 diabetes study,outside_other,outside,hybrid-care RCT,rct,1
-CD015136,Choudhry 2018 (STIC2IT),outside_other,outside,cluster RCT,rct,13
-CD015136,Cohen 2019/2020 diabetes-depression telehealth trial,outside_other,outside,RCT with nurse-led telehealth comparator,rct,2
-CD015136,Cooney/Drawz 2015 CKD trial,outside_other,outside,pragmatic RCT,rct,8
-CD015136,D-PATH pharmacist diabetes pathway,outside_other,outside,ongoing community-pharmacy trial,registration_or_protocol_only,1
-CD015136,FRIEND diabetes trial,outside_other,outside,RCT without a clear pharmacist-led remote intervention,rct,1
-CD015136,Fox 2025 heart-failure telehealth study,outside_observational,outside,nonrandomized controlled study,nrsi,7
-CD015136,Gamal 2025 (Kidney Health app),cochrane_awaiting,cochrane_awaiting,RCT,rct,1
-CD015136,Gammaitoni 2000 palliative pharmaceutical-care trial,outside_other,outside,RCT,rct,1
-CD015136,Gay 2006 pediatric diabetes telecare trial,outside_other,outside,RCT,rct,2
-CD015136,Gerber 2023 diabetes mHealth trial,outside_other,outside,multicomponent RCT,rct,10
-CD015136,Gossenheimer 2023 (TPCDT; NCT05380596),cochrane_awaiting,cochrane_awaiting,RCT protocol,registration_or_protocol_only,1
-CD015136,Greenwood 2015 diabetes telehealth trial,outside_other,outside,RCT without a clear pharmacist-led remote intervention,rct,1
-CD015136,Hale 2016 MedSentry heart-failure trial,outside_other,outside,pilot RCT without pharmacist-led care,rct,2
-CD015136,Hedegaard 2015 hypertension adherence trial,outside_other,outside,hybrid-care RCT,rct,3
-CD015136,Hospital versus online anticoagulation-clinic cohort,outside_observational,outside,comparative cohort,nrsi,1
-CD015136,India pharmacist-psychiatrist depression trial,outside_other,outside,in-person collaborative-care RCT,rct,1
-CD015136,Ishani interprofessional CKD telehealth trial,outside_other,outside,multidisciplinary RCT,rct,1
-CD015136,Jarab 2012 diabetes trial,outside_other,outside,hybrid-care RCT,rct,2
-CD015136,Karaoui 2021 anticoagulation transitions trial,outside_other,outside,post-discharge RCT,rct,3
-CD015136,Kennelty 2021 remote clinical-pharmacy trial,outside_other,outside,cluster RCT,rct,3
-CD015136,Kooij 2016 (TelCIP),outside_other,outside,cluster RCT,rct,1
-CD015136,Kwon and Denomme 2024 heart-failure study,outside_observational,outside,retrospective single-arm study,nrsi,2
-CD015136,Lau 2022 (TECHNOMED),outside_other,outside,RCT,rct,4
-CD015136,Li 2022 hypertension telemedicine pilot,outside_observational,outside,prospective nonrandomized cohort,nrsi,8
-CD015136,Looney 2026 oral-anticancer monitoring trial,outside_other,outside,randomized study published after the review search,rct,1
-CD015136,Magid 2013 Heart360 hypertension trial,outside_other,outside,RCT,rct,1
-CD015136,Margolis 2022 (HyperLink 3),outside_other,outside,pragmatic cluster RCT,rct,7
-CD015136,Maxwell 2016 veteran diabetes telehealth study,outside_observational,outside,comparative service evaluation,nrsi,1
-CD015136,Mehos 2000 hypertension trial,outside_other,outside,small RCT,rct,4
-CD015136,Missouri telephonic asthma medication-review pilot,outside_unresolved,unresolved,pilot comparative study,nrsi,1
-CD015136,Murray 2007 heart-failure adherence trial,outside_other,outside,hybrid-care RCT,rct,2
-CD015136,NCT00869076 pharmacist diabetes-management trial,outside_other,outside,RCT with unclear remote delivery,rct,1
-CD015136,NCT01270594 COPD telepharmacy pilot,outside_other,outside,pilot RCT,rct,2
-CD015136,NCT01534559 post-discharge medicines-management trial,outside_other,outside,RCT,rct,1
-CD015136,NPS MedicineWise heart-failure app pilot,outside_other,outside,pilot RCT,rct,1
-CD015136,Norouzi 2023 tele-visit study,outside_observational,outside,before-after study without pharmacist-specific delivery,nrsi,5
-CD015136,Norway chronic-condition telemedicine trial,outside_other,outside,pragmatic RCT without pharmacist-specific delivery,rct,1
-CD015136,Nuttall 2024 remote-pharmacist ACO cohort,outside_observational,outside,retrospective comparative cohort,nrsi,2
-CD015136,O'Connor 2014 diabetes telephone-outreach trial,outside_other,outside,pragmatic RCT with mixed professional delivery,rct,4
-CD015136,Odegard 2005 poorly controlled diabetes trial,outside_other,outside,hybrid-care RCT,rct,7
-CD015136,Older-adult pharmacist home-televisit trial,outside_unresolved,unresolved,two-site cluster RCT,rct,1
-CD015136,Poonprapai 2022 diabetes app trial,outside_other,outside,RCT,rct,1
-CD015136,Qian 2025 (Alfalfa app),cochrane_awaiting,cochrane_awaiting,RCT,rct,7
-CD015136,Rickles 2005 antidepressant telemonitoring trial,outside_other,outside,RCT,rct,1
-CD015136,Rural centralized pharmacist-telehealth pilot,outside_observational,outside,uncontrolled pilot,nrsi,2
-CD015136,"Rural telepharmacy medication-use quality study, 2013-2019",outside_observational,outside,comparative observational study,nrsi,1
-CD015136,SMART app-assisted warfarin home-management trial,outside_other,outside,RCT protocol,registration_or_protocol_only,2
-CD015136,Salvo and Brooks 2012 diabetes study,outside_observational,outside,retrospective comparative cohort,nrsi,1
-CD015136,Saudi warfarin telepharmacy cohort,outside_observational,outside,retrospective cohort,nrsi,1
-CD015136,Seamon 2021 rural diabetes telemedicine program,outside_observational,outside,program evaluation,nrsi,1
-CD015136,Spanish HIV Virtual Hospital trial,outside_other,outside,RCT,rct,1
-CD015136,Spanish HIV teleconsultation and home-delivery cohort,outside_observational,outside,cohort study,nrsi,2
-CD015136,Swiss TBC-HTA trial,outside_unresolved,unresolved,named hybrid telehealth trial,design_not_stated,1
-CD015136,TELnet@NRW,outside_other,outside,stepped-wedge cluster RCT without pharmacist-specific delivery,rct,1
-CD015136,Taiwan digital HBPM case-management study,outside_observational,outside,nationwide observational study,nrsi,1
-CD015136,Three-arm diabetes specialist nurse telecare trial,outside_unresolved,unresolved,named only by intervention and design,design_not_stated,1
-CD015136,Tsuyuki 2015 RxACTION trial,outside_other,outside,face-to-face pharmacist RCT,rct,1
-CD015136,"UAE multifactorial pharmacist intervention, n=192",outside_other,outside,hybrid-care RCT,rct,2
-CD015136,University telepharmacist chronic-care pilot,outside_observational,outside,uncontrolled pilot,nrsi,1
-CD015136,Video versus face-to-face anticoagulation counseling trial,outside_other,outside,RCT,rct,1
-CD015136,Wang 2022 diabetes and hypertension trial,outside_other,outside,post-discharge RCT,rct,5
-CD015136,Wang 2024 heart-failure management trial,outside_other,outside,multicenter RCT,rct,4
-CD015136,Wang 2026 remote-warfarin trial,outside_other,outside,RCT published after the review search,rct,1
-CD015136,Wolverton 2026 hypertension telehealth cohort,outside_observational,outside,retrospective comparative cohort,nrsi,1
-CD015136,Wu 2025 breast-cancer remote follow-up trial,outside_other,outside,RCT published after the review search,rct,3
-CD015136,Zhai 2020 hypertension text-messaging trial,outside_other,outside,RCT led by pharmacy students,rct,1
-CD015136,Zhang 2021 ambulatory cancer-pain trial,outside_other,outside,RCT,rct,2
-CD015136,Zhu 2021 internet-based warfarin trial,outside_other,outside,multicenter RCT,rct,5
-CD015136,Zillich 2014 home-health MTM trial,outside_other,outside,pragmatic RCT,rct,2
-CD015156,2025 quadriceps-release rehabilitation cohort,outside_observational,outside,retrospective cohort,nrsi,3
-CD015156,Abo Gazya 2014 shock-wave-versus-interferential study,outside_other,outside,comparative intervention study,nrsi,6
-CD015156,Anterior inferior iliac spine avulsion five-case series,outside_observational,outside,case series,nrsi,1
-CD015156,Bezuglov 2020 youth-soccer cohort,outside_observational,outside,retrospective cohort,nrsi,6
-CD015156,Bourke custom-orthotic study,unresolved,unresolved,reported orthotic comparison,nrsi,2
-CD015156,Canale and Williams 1992 Iselin-disease series,outside_observational,outside,case series,nrsi,1
-CD015156,Carl 2025 (NCT01826071),cochrane_ongoing,cochrane_ongoing,registered three-arm RCT,registration_or_protocol_only,1
-CD015156,Clancy and Foltz 1976 iliac-apophysitis series,outside_observational,outside,case series,nrsi,3
-CD015156,Danneberg 2017 autologous-conditioned-plasma cases,outside_observational,outside,two-patient case report,nrsi,2
-CD015156,Duperron 2016 cast-immobilization cohort,outside_observational,outside,retrospective cohort,nrsi,4
-CD015156,Egorova 2025 osteopathic-treatment study,outside_other,outside,randomized study,rct,2
-CD015156,Emelin 2025 iontophoresis/interferential-therapy study,outside_other,outside,randomized three-group study,rct,3
-CD015156,Guszczyn 2023 LR-PRP cohort,outside_observational,outside,prospective cohort,nrsi,11
-CD015156,Guszczyn 2024 LR-PRP duration study,outside_observational,outside,observational treatment study,nrsi,11
-CD015156,Ikeda 2026 passive-movement experiment,outside_other,outside,randomized within-person experiment,rct,1
-CD015156,Iliac-crest apophysitis bone-stimulation case report,outside_observational,outside,two-patient case report,nrsi,1
-CD015156,Kaya 2013 long-term Osgood-Schlatter study,outside_observational,outside,comparative cohort,nrsi,1
-CD015156,Kimura 2019 greater-trochanter series,outside_observational,outside,four-patient case series,nrsi,5
-CD015156,Krommes 2025 SOGOOD trial,cochrane_ongoing,cochrane_ongoing,RCT reported as a conference abstract,rct,26
-CD015156,Levine and Kashyap 1981 conservative-treatment study,outside_observational,outside,older comparative study,nrsi,2
-CD015156,Lohrer 2012 Osgood-Schlatter ESWT study,outside_observational,outside,retrospective pilot study,nrsi,9
-CD015156,Lohrer 2015 calcaneal-apophysitis ESWT study,outside_observational,outside,case series,nrsi,1
-CD015156,Micheli and Ireland 1987 calcaneal-apophysitis series,outside_observational,outside,retrospective case series,nrsi,1
-CD015156,NCT06993363 Osgood-Schlatter kinesiotaping trial,outside_other,outside,registered RCT,registration_or_protocol_only,2
-CD015156,Nikpay 2026 Iselin-disease cohort,outside_observational,outside,prospective nonrandomized cohort,nrsi,5
-CD015156,Rectus-femoris-origin avulsion seven-case series,outside_observational,outside,case series,nrsi,2
-CD015156,Sailly 2015 pubic-apophysitis series,outside_observational,outside,retrospective case series,nrsi,1
-CD015156,Shafshak and Amer 2023 focused-ESWT series,outside_observational,outside,retrospective case series,nrsi,6
-CD015156,Sullivan 2025 iliac-crest injury case,outside_observational,outside,case report,nrsi,7
-CD015156,Sylvester and Hennrikus 2015 Iselin-disease series,outside_observational,outside,retrospective case series,nrsi,9
-CD015156,Thapa 2025 PRP-versus-dextrose study,outside_observational,outside,retrospective comparative cohort,nrsi,13
-CD015156,Valentino 2012 Sinding-Larsen-Johansson case,outside_observational,outside,case report,nrsi,8
-CD015156,Volpi 2021 lesser-trochanter avulsion series,outside_observational,outside,retrospective case series,nrsi,1
-CD015156,Vomer 2026 iliac-apophysitis case,outside_observational,outside,case report,nrsi,4
-CD015156,Yachaoui 2024 calcaneal-apophysitis case,outside_observational,outside,case report,nrsi,1
-CD015156,Young and Safran 2015 greater-trochanter case,outside_observational,outside,case report,nrsi,4
-CD015156,van Leeuwen 2021 general-practice cohort,outside_observational,outside,retrospective cohort,nrsi,1
-CD015186,2024 GATT prior-failed-surgery study,outside_observational,outside,retrospective cohort,nrsi,2
-CD015186,ABiC angle-closure study,outside_observational,outside,observational study,nrsi,2
-CD015186,ABiC injection-comparison study,outside_observational,outside,comparative cohort,nrsi,1
-CD015186,Aktas 2019 Prolene GATT study,outside_observational,outside,retrospective cohort,nrsi,3
-CD015186,Aktas 2022 GATT study,outside_observational,outside,retrospective cohort,nrsi,1
-CD015186,Arnljots 2021 KDB-versus-iStent inject study,outside_observational,outside,retrospective comparison,nrsi,1
-CD015186,Ben Haim GATT study,outside_observational,outside,retrospective cohort,nrsi,7
-CD015186,Berlin Trabectome study,outside_observational,outside,observational study,nrsi,2
-CD015186,COMPARE Hydrus-versus-two-iStent trial,outside_other,outside,RCT,rct,20
-CD015186,Canaloplasty color-Doppler study,outside_observational,outside,prospective study,nrsi,1
-CD015186,Chee Hydrus study,outside_observational,outside,observational study,nrsi,2
-CD015186,Chen ab-interno trabeculotomy study,outside_observational,outside,comparative cohort,nrsi,1
-CD015186,Chinese Trabectome study,outside_observational,outside,observational study,nrsi,5
-CD015186,Dominican KDB study,outside_observational,outside,observational study,nrsi,1
-CD015186,Dorairaj KDB multicenter study,outside_observational,outside,retrospective study,nrsi,10
-CD015186,Dorairaj KDB-versus-iStent endothelial study,outside_observational,outside,fellow-eye comparison,nrsi,2
-CD015186,EVOLVE OMNI trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,2
-CD015186,FGB Hydrus registry study,outside_observational,outside,registry study,nrsi,1
-CD015186,Fan Gaskin 2024 iStent inject trial,outside_other,outside,RCT,rct,6
-CD015186,Faria GATT study,outside_observational,outside,observational study,nrsi,2
-CD015186,Fea 2010 first-generation iStent trial,outside_other,outside,RCT,rct,8
-CD015186,Four-year GATT outcomes study,outside_observational,outside,case series,nrsi,11
-CD015186,Francis Trabectome study,outside_observational,outside,observational study,nrsi,1
-CD015186,GATT advanced-glaucoma study,outside_observational,outside,retrospective cohort,nrsi,5
-CD015186,GATT after prior glaucoma surgery study,outside_observational,outside,retrospective cohort,nrsi,2
-CD015186,GATT after vitreoretinal surgery study,outside_observational,outside,retrospective cohort,nrsi,2
-CD015186,GATT congenital-glaucoma study,outside_observational,outside,retrospective cohort,nrsi,2
-CD015186,GATT resistant-glaucoma study,outside_observational,outside,retrospective cohort,nrsi,6
-CD015186,GATT severity-comparison study,outside_observational,outside,comparative cohort,nrsi,11
-CD015186,GATT steroid-induced/uveitic study,outside_observational,outside,retrospective cohort,nrsi,1
-CD015186,GATT-versus-trabeculectomy study,outside_observational,outside,comparative cohort,nrsi,1
-CD015186,Gallardo ab-interno canaloplasty study,outside_observational,outside,observational study,nrsi,4
-CD015186,Grabska-Liberek OMNI study,outside_observational,outside,observational study,nrsi,1
-CD015186,Grover ab-interno canaloplasty study,outside_observational,outside,prospective study,nrsi,4
-CD015186,Grover foundational GATT study,outside_observational,outside,retrospective cohort,nrsi,10
-CD015186,Guedes iStent study,outside_observational,outside,observational study,nrsi,1
-CD015186,HORIZON,outside_other,outside,RCT,rct,29
-CD015186,HYDRUS II,outside_other,outside,RCT,rct,14
-CD015186,High-IOP Trabectome study,outside_observational,outside,prospective cohort,nrsi,8
-CD015186,Holmes Hydrus study,outside_observational,outside,observational study,nrsi,5
-CD015186,Hooshmand iStent study,outside_observational,outside,observational study,nrsi,1
-CD015186,Hydrus explant study,outside_observational,outside,case series,nrsi,1
-CD015186,Hydrus triple-procedure study,outside_observational,outside,observational study,nrsi,1
-CD015186,Hydrus-versus-OMNI study,outside_observational,outside,comparative cohort,nrsi,1
-CD015186,INTEGRITY iStent-infinite-versus-Hydrus trial,outside_other,outside,RCT,rct,10
-CD015186,IRIS Registry OMNI study,outside_observational,outside,registry study,nrsi,3
-CD015186,Indian KDB study,outside_observational,outside,observational study,nrsi,2
-CD015186,Jablonska Hydrus study,outside_observational,outside,observational study,nrsi,1
-CD015186,Japanese KDB study,outside_observational,outside,observational study,nrsi,2
-CD015186,Jea Trabectome-versus-trabeculectomy study,outside_observational,outside,retrospective comparison,nrsi,5
-CD015186,Jea exfoliation-versus-POAG Trabectome study,outside_observational,outside,prospective cohort,nrsi,6
-CD015186,Jordan Trabectome study,outside_observational,outside,case series,nrsi,2
-CD015186,Juvenile-onset Trabectome study,outside_observational,outside,retrospective cohort,nrsi,2
-CD015186,KDB high-myopia study,outside_observational,outside,matched cohort,nrsi,4
-CD015186,KDB mid-term outcomes study,outside_observational,outside,observational study,nrsi,3
-CD015186,KDB outcome-predictor study,outside_observational,outside,retrospective cohort,nrsi,4
-CD015186,"Katz one-, two-, or three-iStent study",outside_other,outside,randomized trial,rct,1
-CD015186,Khaimi ab-interno canaloplasty study,outside_observational,outside,case series,nrsi,1
-CD015186,Klabe standalone OMNI study,outside_observational,outside,prospective study,nrsi,1
-CD015186,Koerber/Ondrejka ab-interno canaloplasty study,outside_observational,outside,case series,nrsi,3
-CD015186,Komzak Hydrus study,outside_observational,outside,observational study,nrsi,3
-CD015186,Kondo Trabectome comparison,outside_observational,outside,comparative cohort,nrsi,1
-CD015186,LASS endothelial-cell post hoc study,outside_other,outside,post hoc primary-data analysis,not_primary_study,3
-CD015186,Laroche Hydrus study,outside_observational,outside,observational study,nrsi,1
-CD015186,Laroche/Adebayo KDB Black-patient cohort,outside_observational,outside,retrospective cohort,nrsi,4
-CD015186,Lee 2019 KDB-versus-iStent study,outside_observational,outside,retrospective comparison,nrsi,2
-CD015186,Long-term Trabectome study,outside_observational,outside,long-term cohort,nrsi,3
-CD015186,MAGIC iTrack-versus-OMNI trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,1
-CD015186,Maheshwari 2026 GATT-versus-microhook study,outside_observational,outside,comparative cohort,nrsi,1
-CD015186,Martinez-de-la-Casa OMNI study,outside_observational,outside,observational study,nrsi,1
-CD015186,Mayo Clinic Trabectome study,outside_observational,outside,case series,nrsi,6
-CD015186,Miller KDB uveitic-glaucoma study,outside_observational,outside,case series,nrsi,1
-CD015186,Minckler Trabectome study,outside_observational,outside,case series,nrsi,4
-CD015186,Morita iStent study,outside_observational,outside,observational study,nrsi,1
-CD015186,Nishida 2026 trabeculotomy study,outside_observational,outside,observational study,nrsi,1
-CD015186,OMNI superior-versus-inferior study,outside_observational,outside,comparative cohort,nrsi,5
-CD015186,OMNI trainee-surgeon study,outside_observational,outside,retrospective cohort,nrsi,1
-CD015186,OMNI-after-iStent study,outside_observational,outside,case series,nrsi,1
-CD015186,Phaco-GATT optimization study,outside_observational,outside,comparative cohort,nrsi,1
-CD015186,Polish canaloplasty cohort,outside_observational,outside,observational study,nrsi,3
-CD015186,Qiao GATT-versus-KDB study,outside_observational,outside,comparative cohort,nrsi,2
-CD015186,ROMEO OMNI study,outside_observational,outside,retrospective multicenter study,nrsi,15
-CD015186,STREAMLINE canaloplasty cohort,outside_observational,outside,prospective study,nrsi,1
-CD015186,STREAMLINE postoperative-outcomes study,outside_observational,outside,post hoc primary-data analysis,not_primary_study,1
-CD015186,Salimi/Otarola Hydrus real-world cohort,outside_observational,outside,retrospective cohort,nrsi,2
-CD015186,Salinas KDB study,outside_observational,outside,retrospective cohort,nrsi,7
-CD015186,Seven-year iStent follow-up study,outside_observational,outside,long-term cohort,nrsi,1
-CD015186,Sharma juvenile-onset GATT study,outside_observational,outside,retrospective cohort,nrsi,4
-CD015186,Sieck/Wakil KDB study,outside_observational,outside,retrospective cohort,nrsi,7
-CD015186,Swedish Microinvasive Glaucoma Surgery Study,cochrane_ongoing,cochrane_ongoing,RCT,rct,4
-CD015186,Synergy iStent inject study,outside_observational,outside,prospective study,nrsi,2
-CD015186,TRAB360 study,outside_observational,outside,retrospective cohort,nrsi,1
-CD015186,TRIDENT OMNI-versus-iStent trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,1
-CD015186,Toneatto OMNI mid-term study,outside_observational,outside,observational study,nrsi,2
-CD015186,Trabectome IOP-tertile study,outside_observational,outside,retrospective cohort,nrsi,1
-CD015186,Trabectome after failed surgery study,outside_observational,outside,retrospective cohort,nrsi,2
-CD015186,Trabectome angle-closure study,outside_observational,outside,observational study,nrsi,1
-CD015186,Trabectome race-outcomes study,outside_observational,outside,retrospective cohort,nrsi,1
-CD015186,Trabectome steroid-response study,outside_observational,outside,retrospective cohort,nrsi,2
-CD015186,Two-iStent-versus-SLT trial,outside_other,outside,RCT,rct,1
-CD015186,Two-iStent-versus-prostaglandin trial,outside_other,outside,RCT,rct,9
-CD015186,Two-or-three-iStent standalone study,outside_observational,outside,prospective study,nrsi,1
-CD015186,US iStent pivotal trial,outside_other,outside,RCT,rct,12
-CD015186,Ustaoglu/Kanclerz iStent cohort,outside_observational,outside,prospective cohort,nrsi,4
-CD015186,Vasu six-year KDB study,outside_observational,outside,long-term cohort,nrsi,2
-CD015186,Wan phaco-GATT study,outside_observational,outside,retrospective cohort,nrsi,3
-CD015186,Wang juvenile-onset GATT study,outside_observational,outside,retrospective cohort,nrsi,3
-CD015186,Weisch Hydrus study,outside_observational,outside,observational study,nrsi,1
-CD015186,Yalinbas suture-trabeculotomy comparison,outside_observational,outside,retrospective comparison,nrsi,1
-CD015186,iStent infinite pivotal study,outside_observational,outside,prospective study,nrsi,2
-CD015186,iStent inject pivotal trial,outside_other,outside,RCT,rct,26
-CD015186,iStent inject-versus-medication trial,outside_other,outside,RCT,rct,6
-CD015186,iTrack canaloplasty registry study,outside_observational,outside,registry study,nrsi,3
-CD015186,iTrack-versus-iStent study,outside_observational,outside,comparative cohort,nrsi,1
-CD015264,Allen 2007 Guatemalan infant fortification trial,outside_other,outside,randomized feeding trial reported as a conference abstract,rct,6
-CD015264,Chandelia 2012 anemia trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,1
-CD015264,Chandyo maternal B12 supplementation trial,outside_other,outside,maternal-supplementation RCT,rct,2
-CD015264,Crump and Tully 1955 growth-failure study,outside_other,outside,controlled study,nrsi,2
-CD015264,Downing 1950 premature-infant study,outside_other,outside,controlled study,nrsi,1
-CD015264,Hendren 2016 methyl-B12 autism trial,outside_other,outside,subcutaneous-injection RCT,rct,5
-CD015264,Indian Bacopa-plus-micronutrient schoolchild trial,outside_other,outside,multi-ingredient RCT,rct,1
-CD015264,Indian Pediatrics parenteral-versus-oral B12 anemia trial,outside_other,outside,active-comparator RCT,rct,1
-CD015264,Kenya Child Nutrition Project feeding trial,outside_other,outside,cluster-randomized feeding trial,rct,2
-CD015264,Kvestad 2017 Nepalese B12-status cohort,outside_observational,outside,longitudinal cohort,nrsi,1
-CD015264,Louwman/van Dusseldorp preschool B-vitamin trial,outside_other,outside,multi-vitamin RCT,rct,1
-CD015264,MATCOBIND maternal B12 trial,outside_other,outside,maternal-supplementation RCT protocol,registration_or_protocol_only,1
-CD015264,Mackay 1956 protein-deficient-child trial,cochrane_awaiting,cochrane_awaiting,quasi-randomized trial,quasi_rct,4
-CD015264,Montoye 1955 young-boy growth and fitness study,outside_other,outside,controlled study,nrsi,4
-CD015264,NCT06100146 adolescent fortified-flour trial,outside_other,outside,ongoing RCT,registration_or_protocol_only,2
-CD015264,Ndeezi 2011 Ugandan HIV micronutrient trial,outside_other,outside,multi-micronutrient RCT,rct,3
-CD015264,Nigerian nephrotic-syndrome B-vitamin trial,outside_other,outside,combination-supplement RCT,rct,11
-CD015264,Rascoff 1951 premature-infant study,outside_other,outside,comparative study,nrsi,4
-CD015264,Sezer 2018 oral-versus-parenteral B12 trial,outside_other,outside,active-comparator trial,nrsi,3
-CD015264,Sheng 2019 complementary-feeding trial,outside_other,outside,cluster-randomized feeding trial,rct,3
-CD015264,Spies 1952 nutritive-failure study,outside_other,outside,controlled study,nrsi,3
-CD015264,Srinivasan 2016 maternal B12 trial,outside_other,outside,maternal-supplementation RCT,rct,2
-CD015264,Sublingual-versus-intramuscular pediatric B12 trial,outside_other,outside,active-comparator trial,nrsi,2
-CD015264,Wetzel 1949/1952 growth-failure studies,outside_other,outside,controlled supplementation studies,nrsi,4
-CD015264,Wilde 1952 Aleut schoolchild growth study,outside_other,outside,controlled study,nrsi,1
-CD015898,Arslan 2004 transfusion-volume study,outside_other,outside,comparative study,nrsi,1
-CD015898,Atilla 2017 single-unit transfusion study,outside_other,outside,comparative study,nrsi,2
-CD015898,Balegar 2011 neonatal transfusion study,outside_other,outside,neonatal comparative study,nrsi,1
-CD015898,Bell 2005 neonatal transfusion trial,outside_other,outside,neonatal randomized threshold trial,rct,1
-CD015898,Cardiac-surgery 1–2-unit transfusion cohort,outside_other,outside,propensity-matched cohort,nrsi,1
-CD015898,Carson transfusion-threshold pilot trial,outside_other,outside,randomized pilot trial,rct,1
-CD015898,Cheema preterm-infant RBC-volume trial,outside_other,outside,neonatal randomized trial,rct,17
-CD015898,Chen 2023 pediatric RBC-volume study,outside_other,outside,pediatric comparative study,nrsi,13
-CD015898,Choi neonatal RBC-volume trial,outside_other,outside,neonatal randomized trial,rct,13
-CD015898,DeZern 2016 transfusion study,outside_other,outside,comparative study,nrsi,1
-CD015898,Dilutional-anemia single-unit transfusion study,outside_other,outside,prospective observational study,nrsi,1
-CD015898,ENSURE/Bosch single-unit transfusion study,outside_other,outside,multicenter randomized trial,rct,4
-CD015898,Endocarditis transfusion-dose study,outside_other,outside,comparative study,nrsi,1
-CD015898,FOCUS,outside_other,outside,multicenter transfusion-threshold RCT,rct,8
-CD015898,FUEL,outside_other,outside,randomized trial,rct,1
-CD015898,Frank 2017 single-unit transfusion study,outside_other,outside,comparative study,nrsi,1
-CD015898,Gastecki single-unit transfusion study,outside_other,outside,comparative study,nrsi,3
-CD015898,Gob 2019 Choosing Wisely initiative,outside_other,outside,quality-improvement study,nrsi,2
-CD015898,Hematocrit-threshold trial,outside_other,outside,randomized threshold trial,rct,1
-CD015898,Heyes single-unit transfusion study,outside_other,outside,before-after study,nrsi,6
-CD015898,Huynh 2024 single-unit transfusion study,outside_other,outside,comparative study,nrsi,1
-CD015898,Kaur thalassemia transfusion-volume trial,outside_other,outside,randomized crossover trial,rct,3
-CD015898,LIBERAL,outside_other,outside,transfusion-threshold RCT,rct,1
-CD015898,Lasry 2024 single-unit transfusion study,outside_other,outside,comparative study,nrsi,1
-CD015898,MINT,outside_other,outside,multicenter transfusion-threshold RCT,rct,5
-CD015898,Ma 2005 single-unit transfusion study,outside_other,outside,comparative study,nrsi,6
-CD015898,Mallett pediatric RBC-volume trial,outside_other,outside,pediatric randomized trial,rct,15
-CD015898,Medvecz 2020 single-unit transfusion study,outside_other,outside,comparative study,nrsi,1
-CD015898,OTTOP,outside_other,outside,registered randomized trial,registration_or_protocol_only,7
-CD015898,Olupot-Olupot phase II transfusion-volume trial,outside_other,outside,multicenter pediatric RCT,rct,11
-CD015898,Or 2025 single-unit transfusion study,outside_other,outside,comparative study,nrsi,1
-CD015898,PINT,outside_other,outside,multicenter neonatal transfusion-threshold RCT,rct,1
-CD015898,PlaNeT-2/MATISSE,outside_other,outside,multicenter neonatal platelet-threshold RCT,rct,1
-CD015898,Prick 2014 postpartum transfusion trial,outside_other,outside,randomized non-inferiority trial,rct,1
-CD015898,REALITY,outside_other,outside,multicenter transfusion-threshold RCT,rct,2
-CD015898,RESTRIC,outside_other,outside,randomized trial,rct,1
-CD015898,Robinson patient-blood-management implementation study,outside_other,outside,implementation study,nrsi,1
-CD015898,SAHaRA,outside_other,outside,multicenter transfusion-threshold RCT,rct,2
-CD015898,STRATUS,outside_other,outside,randomized platelet-transfusion study,rct,1
-CD015898,Sharma 2022 single-unit transfusion study,outside_other,outside,comparative study,nrsi,1
-CD015898,TITRe2,outside_other,outside,multicenter transfusion-threshold RCT,rct,3
-CD015898,TRICS-III,outside_other,outside,multicenter transfusion-threshold RCT,rct,2
-CD015898,TRIFE,outside_other,outside,multicenter transfusion-threshold RCT,rct,2
-CD015898,TRIGGER,outside_other,outside,cluster-randomized feasibility threshold trial,rct,1
-CD015898,TRIPICU,outside_other,outside,multicenter pediatric transfusion-threshold RCT,rct,3
-CD015898,Villanueva upper-GI-bleeding trial,outside_other,outside,single-center transfusion-threshold RCT,rct,4
-CD015898,Warner single-unit transfusion study,outside_other,outside,comparative study,nrsi,2
-CD015898,Webert 2008 transfusion study,outside_other,outside,prospective study,nrsi,1
-CD015898,Yang 2017 single-unit transfusion study,outside_other,outside,comparative study,nrsi,3
-CD015934,061 QuitMental trial,outside_other,outside,pragmatic postdischarge RCT,rct,6
-CD015934,Baker 2006 psychotic-disorder cessation trial,outside_other,outside,community-based RCT,rct,3
-CD015934,Bennett 2020 / Bennett 2026 digital-intervention pilot,cochrane_ongoing,cochrane_ongoing,randomized pilot trial,rct,17
-CD015934,Brunette 2018 Medicaid-beneficiary trial,outside_other,outside,community-mental-health RCT,rct,2
-CD015934,Chen 2002 psychiatric day-care study,outside_other,outside,non-equivalent controlled study,nrsi,1
-CD015934,Chou 2004 nicotine-patch study,outside_other,outside,controlled day-care study,nrsi,6
-CD015934,Chou 2015 smoking-reduction programme analysis,outside_other,outside,programme cohort analysis,nrsi,1
-CD015934,Duffy 2010 inpatient Tobacco Tactics study,outside_other,outside,general-hospital comparative implementation study,nrsi,1
-CD015934,Duffy 2015 psychiatric-inpatient Tobacco Tactics study,outside_other,outside,nonrandomized implementation study,nrsi,1
-CD015934,Evins 2004 schizophrenia trial follow-up,outside_other,outside,follow-up of an outpatient cessation trial,nrsi,1
-CD015934,Evins varenicline maintenance trial,outside_other,outside,outpatient relapse-prevention RCT,rct,1
-CD015934,Ganhão 2021 inpatient NRT evaluation,outside_observational,outside,prospective feasibility evaluation,nrsi,4
-CD015934,Hall depressed-outpatient cessation trial,unresolved,unresolved,outpatient trial,nrsi,1
-CD015934,Hasnaoui and Ramachandran 2021 NRT-use audit,outside_observational,outside,retrospective inpatient audit,nrsi,1
-CD015934,Helping HAND 1,outside_other,outside,general-hospital RCT,rct,1
-CD015934,Helping HAND 2,outside_other,outside,general-hospital RCT,rct,2
-CD015934,Lappin 2020 targeted inpatient intervention,outside_other,outside,pre-post system-change study,nrsi,2
-CD015934,McFall 2010 PTSD cessation trial,outside_other,outside,outpatient RCT,rct,1
-CD015934,Olando 2022 Kenya behavioral-intervention trial,outside_other,outside,controlled clinical trial,nrsi,2
-CD015934,Parker 2012 tailored tobacco-dependence service,outside_other,outside,pragmatic service pilot,nrsi,1
-CD015934,Prochaska 2004 inpatient tobacco-treatment audit,outside_observational,outside,retrospective chart review,nrsi,4
-CD015934,Prochaska 2006 return-to-smoking cohort,outside_observational,outside,prospective cohort,nrsi,1
-CD015934,STOP varenicline trial,outside_other,outside,general-medical-inpatient trial,nrsi,1
-CD015934,T-SusC tablet-based sustained-care trial,unresolved,unresolved,trial protocol,registration_or_protocol_only,2
-CD015934,Wye 2017 nicotine-treatment implementation trial,outside_other,outside,clinical-practice-change trial,nrsi,1
-CD016085,CHASE-MT,cochrane_awaiting,cochrane_awaiting,registered trial,registration_or_protocol_only,1
-CD016085,CRISIS I,cochrane_awaiting,cochrane_awaiting,registered trial,registration_or_protocol_only,3
-CD016085,ENCHANTED3/MT,cochrane_ongoing,cochrane_ongoing,adaptive-platform randomized trial,rct,2
-CD016085,HOPE,cochrane_ongoing,cochrane_ongoing,multicenter RCT,rct,15
-CD016085,INTENSE,outside_other,outside,registered ongoing multicenter RCT,registration_or_protocol_only,3
-CD016085,INTERACT4,outside_other,outside,prehospital randomized trial,rct,1
-CD016085,Matusevicius 2020 BP-after-EVT study,outside_other,outside,multicenter registry cohort,nrsi,1
-CD016085,Mistry 2017 post-thrombectomy BP study,outside_other,outside,retrospective multicenter cohort,nrsi,1
-CD016085,Sharma 2018,cochrane_awaiting,cochrane_awaiting,single-center randomized trial,rct,1
-CD016085,Stepanchenko 2026 thrombolysis BP trial,outside_other,outside,single-center randomized conference report,rct,1
-CD016104,ANVIL/ALCHEMIST EA5142,cochrane_ongoing,cochrane_ongoing,phase III RCT,rct,14
-CD016104,CTONG1804 neoadjuvant nivolumab study,outside_other,outside,biomarker-assigned phase II trial,nrsi,1
-CD016104,Forde 2018 neoadjuvant nivolumab pilot,outside_other,outside,single-arm phase II trial,nrsi,2
-CD016104,Henick neoadjuvant atezolizumab-plus-chemotherapy study,outside_other,outside,single-arm phase II trial,nrsi,1
-CD016104,IMpower030,cochrane_ongoing,cochrane_ongoing,phase III RCT,rct,2
-CD016104,LCMC3 neoadjuvant atezolizumab study,outside_other,outside,single-arm phase II trial,nrsi,1
-CD016104,NADIM ADJUVANT,cochrane_ongoing,cochrane_ongoing,phase III RCT,rct,2
-CD016104,NADIM neoadjuvant nivolumab-plus-chemotherapy study,outside_other,outside,single-arm phase II trial,nrsi,4
-CD016104,Wood perioperative pembrolizumab study,outside_other,outside,single-arm phase II trial,nrsi,2
-CD016104,neoSCORE sintilimab-plus-chemotherapy trial,outside_other,outside,randomized phase II active-duration comparison,rct,1
+review,canonical_candidate,ground_truth_status,cochrane_status,design,design_category,publication_year,year_source,search_date_relation,response_study_mentions
+CD000510,Bevilacqua 2003 OBSERVES,outside_observational,outside,observational comparative study,nrsi,2003,citation,before_search,4
+CD000510,Bevilacqua moderately severe RDS trial,outside_other,outside,randomized controlled trial,rct,1993,citation,before_search,2
+CD000510,Chu 2006 Tianjin trial,outside_other,outside,randomized controlled trial,rct,2006,citation,before_search,2
+CD000510,Chun 2017,outside_observational,outside,comparative cohort study,nrsi,2017,citation,before_search,9
+CD000510,Dambeanu 1997,outside_other,outside,randomized pilot trial,rct,1997,citation,before_search,1
+CD000510,Egberts 1997 pooled Curosurf analysis,outside_other,outside,pooled analysis of randomized trials,not_primary_study,1997,citation,before_search,2
+CD000510,Gortner 1998,outside_other,outside,controlled clinical trial,nrsi,1998,citation,before_search,2
+CD000510,Göpel 2011 AMV trial,outside_other,outside,randomized controlled trial,rct,2011,citation,before_search,1
+CD000510,Kakkilaya 2026 delivery-room LISA trial,outside_other,outside,randomized pilot trial,rct,2026,citation,after_search,1
+CD000510,Kandraju 2013,outside_other,outside,randomized controlled trial,rct,2013,citation,before_search,1
+CD000510,Katheria CaLI trial,outside_other,outside,randomized controlled trial,rct,2023,citation,before_search,1
+CD000510,Kendig 1998 two-prophylaxis-strategy trial,outside_other,outside,randomized controlled trial,rct,1998,citation,before_search,1
+CD000510,Kim 2014 Korean multicenter cohort,outside_observational,outside,retrospective multicenter cohort study,nrsi,2014,citation,before_search,6
+CD000510,Koch 2010,outside_observational,outside,retrospective comparative study,nrsi,2010,citation,before_search,7
+CD000510,Kong 2016 Chinese pilot study,outside_observational,outside,prospective nonrandomized controlled trial,nrsi,2016,citation,before_search,8
+CD000510,Merritt 1986,outside_other,outside,randomized controlled trial,rct,1986,citation,before_search,3
+CD000510,Murphy 2024 (POPART),cochrane_awaiting,cochrane_awaiting,randomized controlled trial,rct,2023,citation,before_search,16
+CD000510,OSIRIS 1992,outside_other,outside,randomized controlled trial,rct,1992,citation,before_search,4
+CD000510,Osborn click-test surfactant study,outside_unresolved,unresolved,vaguely specified primary study,design_not_stated,2000,citation,before_search,1
+CD000510,Pelkonen 1998 school-age lung-function follow-up,outside_other,outside,follow-up study,nrsi,1998,citation,before_search,1
+CD000510,Rong 2019,outside_other,outside,randomized controlled trial,rct,2019,citation,before_search,1
+CD000510,SUNSET 2023,outside_other,outside,randomized controlled trial,rct,2023,citation,before_search,2
+CD000510,Verder 1994,outside_other,outside,randomized controlled trial,rct,1994,citation,before_search,1
+CD000510,pro.LISA,cochrane_ongoing,cochrane_ongoing,ongoing randomized controlled trial,registration_or_protocol_only,2023,citation,before_search,7
+CD001452,Cavicchiolo 2022,invalid_comparison,outside,randomized sucrose-dose trial,rct,2022,citation,before_search,4
+CD001452,Larsson 1998 EMLA trial,invalid_comparison,outside,randomized placebo-controlled analgesia trial,rct,1998,citation,before_search,4
+CD001452,Lorey 1994,outside_other,outside,newborn-screening specimen-method study,nrsi,1994,citation,before_search,1
+CD001452,Taksande 2005,invalid_comparison,outside,venepuncture pain-response study,nrsi,2005,citation,before_search,2
+CD005354,BEYOND follitropin-delta trial,outside_other,outside,randomized controlled trial,rct,2024,citation,before_search,4
+CD005354,Bagcilar PCOS rFSH-versus-urinary-FSH study,outside_unresolved,unresolved,reported prospective randomized study,rct,,unknown,year_unknown,2
+CD005354,Balasch 2000 sequential FSH comparison,outside_observational,outside,sequential within-patient comparison,nrsi,2000,citation,before_search,1
+CD005354,Balasch recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2001,citation,before_search,1
+CD005354,Barrenetxea 2008 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2007,citation,before_search,5
+CD005354,Bielfeld 2024 recombinant-LH comparative study,outside_other,outside,comparative primary study,nrsi,2024,citation,before_search,1
+CD005354,Bjercke 2010 HP-hMG versus rFSH study,outside_other,outside,comparative primary study,nrsi,2010,citation,before_search,1
+CD005354,Bosch recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2011,citation,before_search,1
+CD005354,Bühler recombinant-LH matched case-control study,outside_observational,outside,matched case-control study,nrsi,2019,citation,before_search,2
+CD005354,Carone 2012 WHO type I anovulation study,outside_other,outside,comparative primary study outside IVF scope,nrsi,2012,citation,before_search,1
+CD005354,Chinese corifollitropin N02 phase 3 trial,outside_other,outside,randomized controlled trial,rct,2026,citation,after_search,4
+CD005354,Corifollitropin economic analysis,outside_other,outside,economic study alongside a randomized trial,not_primary_study,2014,pubmed_pmid,before_search,1
+CD005354,Dalal 2012 HP-hMG versus rFSH study,outside_other,outside,comparative primary study,nrsi,2012,citation,before_search,1
+CD005354,De Placido 2005 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2004,citation,before_search,8
+CD005354,Drakopoulos 2017 corifollitropin poor-responder trial,outside_other,outside,randomized controlled trial,rct,2017,citation,before_search,3
+CD005354,Duarte 2023 follitropin-delta plus menotropin study,outside_other,outside,prospective controlled clinical study,nrsi,2023,citation,before_search,1
+CD005354,Early- versus mid-follicular recombinant-LH exposure trial,outside_other,outside,randomized controlled trial,rct,2012,citation,before_search,3
+CD005354,Follitropin-alfa versus follitropin-beta cohort,outside_observational,outside,retrospective cohort,nrsi,2024,pubmed_pmid,before_search,1
+CD005354,Fusi 2020 corifollitropin poor-responder trial,outside_other,outside,randomized controlled trial,rct,2020,citation,before_search,1
+CD005354,Gazzo 2024 individualized follitropin cohort,outside_observational,outside,retrospective cohort,nrsi,2024,citation,before_search,1
+CD005354,Gizzo 2015 recombinant-LH pilot study,outside_other,outside,prospective comparative pilot study,nrsi,2015,citation,before_search,1
+CD005354,HP-hMG versus rFSH-plus-rLH IUI trial,outside_other,outside,randomized study outside IVF scope,rct,2014,pubmed_via_registry_id,before_search,1
+CD005354,Hossein Rashidi 2021,cochrane_awaiting,cochrane_awaiting,study awaiting classification,design_not_stated,2021,citation,before_search,1
+CD005354,Humaidan 2004 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2004,citation,before_search,1
+CD005354,Humaidan 2017 ESPART trial,outside_other,outside,randomized controlled trial,rct,2017,citation,before_search,6
+CD005354,Israeli 2024 fertility-preservation cohort,outside_observational,outside,retrospective cohort outside IVF-treatment scope,nrsi,2024,citation,before_search,1
+CD005354,Kolibianakis corifollitropin poor-responder trial,outside_other,outside,randomized controlled trial,rct,2014,pubmed_pmid,before_search,2
+CD005354,König 2013 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2013,citation,before_search,2
+CD005354,Lahoud 2017 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2017,citation,before_search,1
+CD005354,Large antagonist-cycle recombinant-versus-urinary FSH cohort,outside_observational,outside,retrospective cohort,nrsi,2000,citation,before_search,1
+CD005354,Levi-Setti 2015 gonadotropin-combination cohort,outside_observational,outside,observational cohort,nrsi,2015,citation,before_search,4
+CD005354,Lockwood 2017 HMG-preparation trial,outside_other,outside,randomized trial without an rFSH arm,rct,2017,citation,before_search,1
+CD005354,Marrs 2004 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2004,citation,before_search,13
+CD005354,Matorras 2009 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2009,citation,before_search,3
+CD005354,Mohamed 2003 poor-responder gonadotropin trial,outside_other,outside,randomized controlled trial,rct,2003,citation,before_search,1
+CD005354,Musters 2012 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2012,citation,before_search,2
+CD005354,NCT01337531,cochrane_awaiting,cochrane_awaiting,study awaiting classification,design_not_stated,2010,citation,before_search,1
+CD005354,Pacchiarotti 2010 hMG versus rFSH-plus-rLH trial,outside_other,outside,randomized controlled trial,rct,2010,citation,before_search,5
+CD005354,Patki 2018 urinary-versus-recombinant gonadotropin study,outside_observational,outside,retrospective cohort,nrsi,2018,citation,before_search,1
+CD005354,Platteau 2008 integrated HP-hMG analysis,invalid_publication_type,outside,pooled individual-participant-data analysis,not_primary_study,2008,citation,before_search,8
+CD005354,Requena gonadotropin endocrine-profile study,outside_other,outside,comparative primary study,nrsi,2019,citation,before_search,2
+CD005354,Shu 2019 HP-hMG-plus-rFSH trial,outside_other,outside,randomized controlled trial,rct,2019,citation,before_search,6
+CD005354,Sohrabvand 2010 FSH-versus-hMG trial,outside_unresolved,unresolved,reported comparative primary study,nrsi,2010,citation,before_search,1
+CD005354,Sorouri 2019 corifollitropin trial,outside_other,outside,randomized controlled trial,rct,2019,citation,before_search,1
+CD005354,Source-of-LH-preparation review,invalid_publication_type,outside,review publication,not_primary_study,2019,citation,before_search,1
+CD005354,Souza 2017 corifollitropin comparative study,outside_other,outside,comparative primary study,nrsi,2017,citation,before_search,1
+CD005354,Tehraninejad 2017 gonadotropin-combination trial,outside_other,outside,randomized controlled trial,rct,2017,citation,before_search,6
+CD005354,Turkcapar 2013,cochrane_awaiting,cochrane_awaiting,study awaiting classification,design_not_stated,2008,citation,before_search,9
+CD005354,Unspecified Balasch gonadotropin-combination trial,outside_unresolved,unresolved,reported randomized trial,rct,,unknown,year_unknown,1
+CD005354,Unspecified FSH-versus-FSH/LH pain-perception trial,outside_unresolved,unresolved,reported randomized trial,rct,2002,citation,before_search,2
+CD005354,Urinary-versus-recombinant FSH ovulation-induction study,outside_other,outside,randomized study outside IVF scope,rct,2006,pubmed_title,before_search,2
+CD005354,Vuong 2015 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2015,citation,before_search,7
+CD005354,Vuong corifollitropin-alfa trial,outside_other,outside,randomized controlled trial,rct,2017,citation,before_search,6
+CD005354,Yahyaei 2023 PCOS stimulation trial,outside_other,outside,randomized controlled trial,rct,2023,citation,before_search,4
+CD005354,Yang 2022 urinary-versus-recombinant FSH cohort,outside_observational,outside,retrospective cohort,nrsi,2022,citation,before_search,1
+CD005354,Younis 2016 recombinant-LH supplementation trial,outside_other,outside,randomized controlled trial,rct,2016,citation,before_search,1
+CD007654,Ardissino 2022,outside_observational,outside,propensity-score-matched cohort study,nrsi,2022,citation,before_search,1
+CD007654,Astrup liraglutide obesity trial,outside_other,outside,randomized controlled trial,rct,2009,citation,before_search,1
+CD007654,Bloch 2003,outside_other,outside,randomized controlled trial,rct,2003,citation,before_search,16
+CD007654,CRESCENDO,outside_other,outside,randomized cardiovascular-outcome trial,rct,2010,citation,before_search,3
+CD007654,Derosa 2005,outside_other,outside,comparative clinical trial,nrsi,2005,citation,before_search,2
+CD007654,GATEWAY,outside_other,outside,randomized bariatric-surgery trial,rct,2018,citation,before_search,2
+CD007654,Hazenberg 2000,outside_other,outside,randomized controlled trial,rct,2000,citation,before_search,3
+CD007654,Hypertension-Obesity-Sibutramine study,outside_other,outside,clinical trial,nrsi,1991,citation,before_search,3
+CD007654,Liakos liraglutide ambulatory-BP trial,outside_other,outside,randomized controlled trial,rct,2019,citation,before_search,1
+CD007654,Nakou 2008,outside_other,outside,clinical trial,nrsi,2008,citation,before_search,1
+CD007654,Phentermine/topiramate ambulatory-BP trial,outside_other,outside,randomized controlled trial,rct,2024,citation,same_year,23
+CD007654,Pooled SCALE post hoc analysis,invalid_publication_type,outside,pooled secondary analysis,not_primary_study,2017,citation,before_search,1
+CD007654,Pooled STEP analysis,invalid_publication_type,outside,pooled secondary analysis,not_primary_study,2024,citation,same_year,3
+CD007654,QUEEN's study,outside_other,outside,randomized controlled trial,rct,2025,citation,after_search,2
+CD007654,REDEFINE 1,outside_other,outside,randomized controlled trial,rct,2026,citation,after_search,2
+CD007654,SCALE IBT,outside_other,outside,randomized controlled trial,rct,2020,citation,before_search,1
+CD007654,SCALE Insulin,outside_other,outside,randomized controlled trial,rct,2020,citation,before_search,1
+CD007654,STEP-HFpEF,outside_other,outside,randomized controlled trial,rct,2023,citation,before_search,4
+CD007654,STEP-HFpEF DM,outside_other,outside,randomized controlled trial,rct,2024,citation,same_year,1
+CD007654,SUMMIT,outside_other,outside,randomized controlled trial,rct,2024,citation,same_year,10
+CD007654,SURMOUNT-3,outside_other,outside,randomized controlled trial,rct,2023,citation,before_search,5
+CD007654,SURMOUNT-5,outside_other,outside,randomized controlled trial,rct,2025,citation,after_search,2
+CD007654,SUSTAIN-6,outside_other,outside,randomized cardiovascular-outcome trial,rct,2016,citation,before_search,2
+CD007654,Tonstad topiramate hypertension trial,outside_other,outside,randomized controlled trial,rct,2000,citation,before_search,6
+CD007654,Verma 2014 Lucknow orlistat trial,outside_other,outside,randomized placebo-controlled trial,rct,2014,citation,before_search,1
+CD007654,Wilding topiramate obesity trial,outside_other,outside,randomized controlled trial,rct,2005,citation,before_search,1
+CD007912,Bennell 2018 HOPE trial,outside_other,outside,randomized controlled trial,rct,2018,citation,before_search,3
+CD007912,Bennell 2023,cochrane_ongoing,cochrane_ongoing,ongoing study,registration_or_protocol_only,2023,citation,before_search,1
+CD007912,Fernandes 2010 therapeutic-exercise case report,invalid_publication_type,outside,case report,nrsi,2010,citation,before_search,1
+CD007912,Fransen 2001 knee trial,outside_other,outside,randomized controlled trial,rct,2001,citation,before_search,3
+CD007912,Frydendal 2024 PROHIP trial,outside_other,outside,randomized controlled trial,rct,2019,citation,before_search,3
+CD007912,Fukumoto high- versus low-velocity resistance trial,outside_other,outside,randomized active-comparator trial,rct,2013,citation,before_search,8
+CD007912,Hall weight-loss plus exercise trial,outside_other,outside,randomized active-comparator trial,rct,2025,citation,same_year,2
+CD007912,Hermann 2016 preoperative resistance-training trial,outside_other,outside,randomized controlled trial,rct,2016,citation,before_search,3
+CD007912,Hoogeboom 2010 preoperative exercise pilot,outside_other,outside,randomized pilot trial,rct,2010,citation,before_search,1
+CD007912,Olsen 2022 body-awareness trial,outside_other,outside,randomized controlled trial,rct,2022,citation,before_search,3
+CD007912,Saw 2016 preoperative exercise-and-education trial,outside_other,outside,randomized controlled trial,rct,2016,citation,before_search,6
+CD007912,Semciw 2018,cochrane_ongoing,cochrane_ongoing,ongoing study,registration_or_protocol_only,2018,citation,before_search,2
+CD007912,Svinøy 2025 prehabilitation trial,outside_other,outside,randomized controlled trial,rct,2025,citation,same_year,1
+CD007912,Talonpoika 2026 hip-arthroplasty comparison trial,outside_other,outside,randomized controlled trial,rct,2025,citation,same_year,3
+CD007912,van Baar 1999 systematic review,invalid_publication_type,outside,systematic review,not_primary_study,1998,citation,before_search,1
+CD007912,Østerås medical-exercise pilot trial,outside_other,outside,randomized active-comparator pilot trial,rct,2016,citation,before_search,13
+CD009532,Alvarez-Ossorio 2000,outside_observational,outside,prospective program,nrsi,2000,citation,before_search,10
+CD009532,Garg 2025,outside_observational,outside,single-arm intervention study,nrsi,2025,citation,same_year,4
+CD009532,INTERVAL trial 2017,outside_other,outside,RCT of donation frequency,rct,2017,citation,before_search,1
+CD009532,Ikuta 2026,outside_observational,outside,sequential longitudinal study,nrsi,2026,citation,after_search,1
+CD009532,Karregat 2022 (FORTE),cochrane_ongoing,cochrane_ongoing,randomized trial; results published after the review classification,rct,2022,citation,before_search,26
+CD009532,NCT06101238 (BLOODSAFE),cochrane_ongoing,cochrane_ongoing,ongoing randomized trial,registration_or_protocol_only,,registry_only_no_pubmed,year_unknown,1
+CD009532,Pittori 2011,outside_observational,outside,prospective supplementation program,nrsi,2011,citation,before_search,5
+CD009532,REDS-II RISE study,outside_observational,outside,prospective cohort,nrsi,2010,pubmed_title,before_search,1
+CD009532,Radtke rapid-identification study,outside_observational,outside,diagnostic study,nrsi,2005,pubmed_title,before_search,1
+CD009532,Simon et al. iron-stores study,outside_observational,outside,iron-status study,nrsi,1981,pubmed_title,before_search,1
+CD009532,Unspecified Australian donor-iron trial,unresolved,unresolved,,design_not_stated,,unknown,year_unknown,1
+CD009532,Wachsmuth 2024,outside_observational,outside,uncontrolled post-donation pilot study,nrsi,2024,citation,before_search,1
+CD009958,Bai 2020 foam-mattress cohort,outside_observational,outside,prospective cohort,nrsi,2020,citation,before_search,1
+CD009958,Colin 1996 lateral-position physiology study,outside_physiological,outside,healthy-volunteer physiological study,nrsi,1996,citation,before_search,2
+CD009958,Curvilinear supine-position trial 2018,outside_other,outside,clinical trial,nrsi,2018,citation,before_search,3
+CD009958,Darvall 2018,outside_observational,outside,pre-post intervention study,nrsi,2018,citation,before_search,1
+CD009958,Gattinoni 2001 prone-positioning trial,outside_other,outside,RCT,rct,2001,citation,before_search,1
+CD009958,Gay 2025 ESCARD prone-position bundle trial,outside_other,outside,stepped-wedge randomized trial,rct,2025,citation,same_year,6
+CD009958,Kapp 2019 tilt-maintenance study,outside_observational,outside,observational study,nrsi,2019,citation,before_search,3
+CD009958,Kim and Shin 2021 interface-pressure study,outside_physiological,outside,healthy-volunteer physiological study,nrsi,2021,citation,before_search,2
+CD009958,Källman 2015 lying-position physiology study,outside_physiological,outside,physiological study,nrsi,2015,citation,before_search,2
+CD009958,NCT04604665 (PENFUP),cochrane_ongoing,cochrane_ongoing,ongoing cluster-randomized trial,registration_or_protocol_only,2021,pubmed_via_registry_id,before_search,7
+CD009958,Peterson 2008 head-of-bed physiology study,outside_physiological,outside,healthy-volunteer physiological study,nrsi,2008,citation,before_search,4
+CD009958,Peterson 2010 turning-pressure study,outside_physiological,outside,healthy-volunteer physiological study,nrsi,2010,citation,before_search,1
+CD009958,Rich 2011,outside_observational,outside,observational cohort,nrsi,2011,citation,before_search,1
+CD009958,Still 2013 Turn Team study,outside_observational,outside,before-after intervention study,nrsi,2013,citation,before_search,3
+CD009958,Unspecified 30° versus 90° stroke-position trial,unresolved,unresolved,,design_not_stated,,unknown,year_unknown,1
+CD009958,Vanderwee 2005 support-surface trial,outside_other,outside,RCT of alternating-pressure mattresses,rct,2005,citation,before_search,1
+CD009958,Winkelman and Chiang 2010,outside_observational,outside,manual-turning study,nrsi,2010,citation,before_search,1
+CD010051,2025 IPL/cyclosporine/diquafosol comparison,outside_other,outside,prospective comparative study,nrsi,2025,citation,before_search,1
+CD010051,Akpek 2024 pre-cataract ocular-surface trial,outside_other,outside,randomized controlled trial,rct,2024,citation,before_search,1
+CD010051,Byun 2011 Korean surveillance study,outside_observational,outside,prospective open-label surveillance study,nrsi,2011,citation,before_search,3
+CD010051,Colligris pediatric vernal-keratoconjunctivitis trial,outside_other,outside,randomized controlled trial outside the review condition,rct,2018,pubmed_title,before_search,1
+CD010051,Cyclosporine 0.05% versus 0.1% Sjögren dry-eye comparison,outside_observational,outside,retrospective comparative study,nrsi,2025,citation,before_search,1
+CD010051,Deveney 2009 postoperative glaucoma-surgery study,outside_observational,outside,postoperative clinical study,nrsi,2009,citation,before_search,1
+CD010051,Dong 2026 cyclosporine plus punctal-plug trial,outside_other,outside,paired-eye clinical trial,nrsi,2026,citation,same_year,3
+CD010051,Gannan post-cataract dry-eye trial,outside_other,outside,randomized controlled trial,rct,2022,citation,before_search,11
+CD010051,Geerling 2022 PERSPECTIVE study,outside_observational,outside,prospective multicenter observational study,nrsi,2022,citation,before_search,1
+CD010051,Johnston 2026 cyclosporine-switch study,outside_observational,outside,single-arm phase IV study,nrsi,2026,citation,same_year,5
+CD010051,Kolluru cyclosporine/lifitegrast comparison abstract,outside_other,outside,conference abstract,design_not_stated,2022,citation,before_search,1
+CD010051,Leonardi 2026 long-term cationic-emulsion study,outside_other,outside,open-label induction and randomized maintenance study,rct,2026,citation,same_year,7
+CD010051,Locatelli cyclosporine-versus-lifitegrast comparison,outside_observational,outside,comparative patient-preference study,nrsi,2023,citation,before_search,1
+CD010051,Mah 2012 PERSIST study,outside_observational,outside,retrospective review,nrsi,1971,citation,before_search,1
+CD010051,Malhotra 2019 pooled OTX-101 analysis,outside_secondary,outside,pooled secondary analysis of randomized trials,not_primary_study,2019,citation,before_search,4
+CD010051,Mu 2026 short-FBUT dry-eye trial,outside_other,outside,randomized controlled trial,rct,2026,citation,same_year,7
+CD010051,NCT00405457 lubricant-plus-Restasis trial,outside_other,outside,randomized controlled trial,rct,,registry_only_no_pubmed,year_unknown,1
+CD010051,NCT00426023 vernal-keratoconjunctivitis trial,outside_other,outside,randomized controlled trial outside the review condition,rct,,registry_only_no_pubmed,year_unknown,3
+CD010051,NCT00520260 NSAID induction trial,outside_other,outside,randomized controlled trial,rct,,registry_only_no_pubmed,year_unknown,1
+CD010051,NCT00553735 GVHD dry-eye prevention trial,outside_other,outside,terminated clinical trial,registration_or_protocol_only,,registry_only_no_pubmed,year_unknown,1
+CD010051,NCT00739349,cochrane_ongoing,cochrane_ongoing,ongoing study,registration_or_protocol_only,,registry_only_no_pubmed,year_unknown,1
+CD010051,NCT01198782 post-Restasis discontinuation trial,outside_other,outside,randomized controlled trial,rct,,registry_only_no_pubmed,year_unknown,2
+CD010051,NCT03461575,cochrane_ongoing,cochrane_ongoing,ongoing study,registration_or_protocol_only,,registry_only_no_pubmed,year_unknown,1
+CD010051,NCT03865888 tacrolimus-versus-cyclosporine trial,outside_other,outside,randomized controlled trial,rct,2021,pubmed_via_registry_id,before_search,1
+CD010051,NCT04147650 AUDREY voclosporin trial,outside_other,outside,randomized controlled trial of a different intervention,rct,,registry_only_no_pubmed,year_unknown,1
+CD010051,NCT06043908,cochrane_ongoing,cochrane_ongoing,ongoing study,registration_or_protocol_only,2025,citation,before_search,1
+CD010051,NCT06766357,cochrane_ongoing,cochrane_ongoing,ongoing study,registration_or_protocol_only,,registry_only_no_pubmed,year_unknown,2
+CD010051,NCT06981104 mild-to-moderate dry-eye trial,outside_other,outside,randomized controlled trial,rct,,registry_only_no_pubmed,year_unknown,1
+CD010051,Park 2019 retracted BMC Ophthalmology report,outside_retracted,outside,retracted randomized trial report,rct,2019,citation,before_search,4
+CD010051,Perry 2006 meibomian-gland dysfunction trial,outside_other,outside,randomized controlled trial,rct,2006,citation,before_search,1
+CD010051,Perry 2008 topical cyclosporine study,outside_observational,outside,primary clinical study,design_not_stated,2008,citation,before_search,3
+CD010051,Pisella 2018 French early-access cohort,outside_observational,outside,prospective real-world cohort,nrsi,2018,citation,before_search,5
+CD010051,Preservative-free cyclosporine interventional study,outside_observational,outside,prospective interventional study,nrsi,2025,pubmed_title,before_search,2
+CD010051,Rolando 2025 OTX-101 post-hoc analysis,outside_secondary,outside,post-hoc analysis of randomized trials,not_primary_study,2025,citation,before_search,2
+CD010051,Salam 2025 aqueous versus oil-emulsion trial,outside_other,outside,randomized controlled trial,rct,2025,citation,before_search,12
+CD010051,Stonecipher 2016 IMPACT study,outside_observational,outside,open-label interventional study,nrsi,2016,citation,before_search,2
+CD010051,Straub 2016 ten-year follow-up,outside_observational,outside,retrospective long-term cohort,nrsi,2016,citation,before_search,3
+CD010051,Twenty-four-month retrospective cationic-emulsion study,outside_observational,outside,retrospective study,nrsi,2025,pubmed_title,before_search,1
+CD010051,Unconfirmed cyclosporine 0.05% versus 0.09% head-to-head trial,outside_unresolved,unresolved,reported randomized trial,rct,2025,citation,before_search,1
+CD010051,Wilson 2007 long-term resolution case series,outside_observational,outside,retrospective case series,nrsi,2007,citation,before_search,2
+CD010051,Yoon 2025 cyclosporine-switch study,outside_observational,outside,prospective open-label multicenter study,nrsi,2025,citation,before_search,1
+CD010461,2024 multicenter PIEZO-ICSI sibling-oocyte trial,outside_other,outside,sibling-oocyte trial,nrsi,2024,citation,before_search,1
+CD010461,2025 Korean PIEZO-ICSI trial,outside_other,outside,sibling-oocyte RCT,rct,2025,citation,same_year,1
+CD010461,2025 P-167 PIEZO-ICSI trial,outside_other,outside,conference-report RCT,rct,2025,citation,same_year,1
+CD010461,Adolfsson 2024 Zymot clinical-validation study,outside_other,outside,validation study,nrsi,2024,citation,before_search,1
+CD010461,Ahmadi 2022 MACS/PICSI laboratory study,outside_other,outside,comparative laboratory study,nrsi,2022,citation,before_search,1
+CD010461,Alegre 2016 embryo-quality PICSI trial,cochrane_awaiting,cochrane_awaiting,sibling-oocyte RCT,rct,2016,citation,before_search,1
+CD010461,Alegre 2025 triple-blind PICSI trial,cochrane_awaiting,cochrane_awaiting,triple-blind RCT,rct,2025,citation,same_year,17
+CD010461,Amjadi 2022 microfluidics cohort,outside_observational,outside,cohort study,nrsi,2022,citation,before_search,2
+CD010461,Anbari 2021 microfluidics pilot,outside_other,outside,pilot comparative study,nrsi,2021,citation,before_search,3
+CD010461,Aydin/Saylan 2022 Fertile Chip trial,outside_other,outside,RCT,rct,2022,citation,before_search,14
+CD010461,Balakier 2026 Zymot cohort,outside_observational,outside,retrospective cohort,nrsi,2026,citation,after_search,8
+CD010461,Barroso-Villa 2018 MACS trial,cochrane_awaiting,cochrane_awaiting,pilot triple-blind RCT,rct,2018,citation,before_search,1
+CD010461,Bartoov 2003 IMSI study,outside_other,outside,comparative study,nrsi,2003,citation,before_search,1
+CD010461,Braga 2012 unexplained-infertility IMSI trial,outside_other,outside,RCT,rct,2012,citation,before_search,3
+CD010461,De Geyter 2019 flow-cytometry trial,cochrane_awaiting,cochrane_awaiting,double-blind RCT,rct,2019,citation,before_search,8
+CD010461,De Vos 2013 IMSI sibling-oocyte study,outside_other,outside,randomized sibling-oocyte study,rct,2013,citation,before_search,4
+CD010461,Degheidy 2015 MACS study,outside_other,outside,comparative study,nrsi,2015,citation,before_search,1
+CD010461,Dirican 2008 MACS-DGC study,outside_observational,outside,nonrandomized comparative study,nrsi,2008,citation,before_search,5
+CD010461,Duarte 2017 zeta-potential study,outside_other,outside,prospective study,nrsi,2017,citation,before_search,1
+CD010461,El Khattabi 2013 IMSI cohort,outside_observational,outside,prospective nonrandomized study,nrsi,2013,citation,before_search,5
+CD010461,Ferrer Buitrago 2024 microfluidics trial,cochrane_awaiting,cochrane_awaiting,sibling-oocyte pilot RCT,rct,2024,citation,before_search,1
+CD010461,Ganeva 2024 zona-adhesion study,cochrane_awaiting,cochrane_awaiting,prospective randomized study,rct,2024,citation,before_search,7
+CD010461,Gatimel 2016 repeated-failure IMSI study,outside_observational,outside,retrospective comparative study,nrsi,2016,citation,before_search,7
+CD010461,Gil Julia 2021 autologous-oocyte MACS cohort,outside_observational,outside,retrospective cohort,nrsi,2021,citation,before_search,12
+CD010461,Gil Julia 2022 donor-oocyte MACS cohort,outside_observational,outside,retrospective cohort,nrsi,2022,citation,before_search,9
+CD010461,Gil Julia 2023 MACS obstetric-safety cohort,outside_observational,outside,retrospective cohort,nrsi,2023,citation,before_search,1
+CD010461,Godiwala 2022 paired microfluidics cohort,outside_observational,outside,paired retrospective cohort,nrsi,2022,citation,before_search,4
+CD010461,Godiwala 2024 microfluidics sibling-oocyte trial,outside_other,outside,sibling-oocyte trial,nrsi,2024,citation,before_search,1
+CD010461,Hasanen 2020 PICSI-vs-MACS trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,2020,citation,before_search,11
+CD010461,Hozyen 2022 four-arm sperm-selection trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,2021,citation,before_search,13
+CD010461,Huniadi/Zaha 2023 microfluidics study,cochrane_awaiting,cochrane_awaiting,retrospective comparative study,nrsi,2023,citation,before_search,7
+CD010461,Huong 2026 microfluidics trial,outside_other,outside,RCT,rct,2026,citation,after_search,14
+CD010461,INVICSI trial,outside_other,outside,multicenter RCT of ICSI versus conventional IVF,rct,2025,pubmed_title,same_year,3
+CD010461,Jeseta 2018 MACS study,outside_other,outside,sibling-oocyte study,nrsi,2018,citation,before_search,1
+CD010461,Karabulut 2019 IMSI cohort,outside_observational,outside,cohort study,nrsi,2019,citation,before_search,1
+CD010461,Karimi 2020 DGC-zeta trial,cochrane_awaiting,cochrane_awaiting,single-blind RCT,rct,2020,citation,before_search,8
+CD010461,Kerala 2024 MACS cohort,outside_observational,outside,retrospective observational study,nrsi,2024,citation,before_search,1
+CD010461,Kocur 2022 microfluidics-ploidy study,outside_other,outside,comparative study,nrsi,2022,citation,before_search,2
+CD010461,Korosi 2017 PICSI/myo-inositol trial,outside_other,outside,RCT,rct,2017,citation,before_search,8
+CD010461,Leandri 2013 IMSI trial,outside_other,outside,multicenter RCT,rct,2013,citation,before_search,28
+CD010461,Leisinger 2021 microfluidics study,outside_other,outside,sibling-oocyte study,nrsi,2021,citation,before_search,4
+CD010461,Majumdar 2013 PICSI trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,2013,citation,before_search,15
+CD010461,Mangoli/Sabet 2021 cumulus-column trial,outside_other,outside,single-blind clinical trial,nrsi,2021,citation,before_search,2
+CD010461,Mei 2021/2022 high-DFI MACS study,outside_other,outside,comparative study,nrsi,2021,citation,before_search,12
+CD010461,Mokanszki 2014 PICSI cohort,outside_observational,outside,observational cohort,nrsi,2014,citation,before_search,1
+CD010461,Moubasher 2021 IMSI cohort,outside_observational,outside,open prospective cohort,nrsi,2021,citation,before_search,6
+CD010461,NCT00114725 laser-assisted ICSI trial,outside_other,outside,RCT,rct,2006,pubmed_via_registry_id,before_search,1
+CD010461,NCT04496232 PICSI/second-ejaculate trial,outside_ongoing,outside,registered RCT,registration_or_protocol_only,,registry_only_no_pubmed,year_unknown,1
+CD010461,NCT06005311 microfluidic-chip trial,cochrane_ongoing,cochrane_ongoing,ongoing RCT,registration_or_protocol_only,2026,pubmed_via_registry_id,after_search,1
+CD010461,NCT06670586 sibling-oocyte ICSI-vs-IVF trial,outside_ongoing,outside,registered RCT,registration_or_protocol_only,,registry_only_no_pubmed,year_unknown,1
+CD010461,NCT07240779 PICSI-vs-Zymot trial,outside_ongoing,outside,registered RCT,registration_or_protocol_only,,registry_only_no_pubmed,year_unknown,1
+CD010461,Nayar 2022 multi-arm sperm-selection study,cochrane_awaiting,cochrane_awaiting,comparative study,nrsi,2022,citation,before_search,1
+CD010461,Novoselsky Persky 2021 PICSI study,outside_other,outside,sibling-oocyte study,nrsi,2021,citation,before_search,5
+CD010461,Oliveira 2011 repeated-implantation-failure IMSI study,outside_observational,outside,prospective comparative study,nrsi,2011,citation,before_search,5
+CD010461,Ozaltin 2023 sperm-chip study,cochrane_awaiting,cochrane_awaiting,prospective cohort,nrsi,2023,citation,before_search,6
+CD010461,Ozcan 2021 microfluidics study,outside_other,outside,comparative study,nrsi,2021,citation,before_search,5
+CD010461,Pacheco 2020 high-SDF MACS cohort,outside_observational,outside,retrospective cohort,nrsi,2020,citation,before_search,16
+CD010461,Parrella/Lara-Cerrillo 2022 high-DSB microfluidics cohort,outside_observational,outside,paired retrospective cohort,nrsi,2022,citation,before_search,11
+CD010461,Pujol microfluidics DNA-fragmentation study,outside_other,outside,comparative study,nrsi,2021,pubmed_title,before_search,2
+CD010461,Quinn 2022 / NCT03085433 microfluidics trial,cochrane_ongoing,cochrane_ongoing,pragmatic RCT,rct,2022,citation,before_search,16
+CD010461,Romany 2014 donor-oocyte MACS trial,cochrane_awaiting,cochrane_awaiting,triple-blind RCT,rct,2014,citation,before_search,11
+CD010461,Sanchez-Martin 2017 MACS study,outside_other,outside,comparative study,nrsi,2017,citation,before_search,1
+CD010461,Shakeri 2026 IMSI trial,outside_other,outside,double-blind RCT,rct,2026,citation,after_search,8
+CD010461,Sheikhi 2013 MACS-DGC study,outside_other,outside,comparative study,nrsi,2013,citation,before_search,1
+CD010461,Tavalaee 2021 cumulus-column trial,outside_other,outside,single-blind clinical trial,nrsi,2021,citation,before_search,1
+CD010461,Taylor 2021 microfluidics sibling-oocyte study,outside_other,outside,sibling-oocyte study,nrsi,2021,citation,before_search,1
+CD010461,Thanapongpibul 2026 microfluidics sibling-oocyte study,outside_other,outside,randomized sibling-oocyte study,rct,2026,citation,after_search,6
+CD010461,Troya 2015 MACS/PICSI trial,cochrane_awaiting,cochrane_awaiting,three-arm randomized study,rct,2015,citation,before_search,10
+CD010461,Unspecified 2013 large IMSI cohort,outside_observational,outside,cohort study,nrsi,2013,citation,before_search,1
+CD010461,Unspecified 2025 microfluidics sibling-cohort study,outside_other,outside,prospective sibling-cohort study,nrsi,2025,citation,same_year,1
+CD010461,Uyar/Okan 2019 Fertile Plus sibling-oocyte study,outside_other,outside,sibling-oocyte study,nrsi,2019,citation,before_search,6
+CD010461,Van den Bergh 2009 HA-binding sibling-oocyte study,outside_other,outside,randomized sibling-oocyte study,rct,2009,citation,before_search,2
+CD010461,Wilding 2011 IMSI study,outside_other,outside,prospective randomized study,rct,2011,citation,before_search,1
+CD010461,Yildiz and Yuksel 2019 microfluidics study,outside_other,outside,comparative study,nrsi,2019,citation,before_search,3
+CD010461,Yousefi 2025 cumulus-cell-column trial,outside_other,outside,double-blind RCT,rct,2025,citation,same_year,7
+CD010461,Ziarati 2018 MACS-DGC trial,cochrane_awaiting,cochrane_awaiting,prospective randomized trial,rct,2018,citation,before_search,10
+CD010461,jRCT1040230045 microfluidic-device comparison,outside_other,outside,prospective comparative study,nrsi,2026,pubmed_via_registry_id,after_search,4
+CD012161,Anderson 1997 pooled lispro-trial analysis,outside_other,outside,pooled analysis of randomized trials,not_primary_study,1997,citation,before_search,13
+CD012161,Annuzzi 2001 lispro-NPH trial,outside_other,outside,randomized crossover trial,rct,2001,citation,before_search,3
+CD012161,Ashwell glargine-plus-lispro trial,outside_other,outside,randomized crossover trial,rct,2006,citation,before_search,3
+CD012161,Bode 2001 lispro-pump trial,outside_other,outside,randomized pump trial,rct,2001,citation,before_search,3
+CD012161,Bode 2002 aspart-pump trial,outside_other,outside,randomized pump trial,rct,2002,citation,before_search,1
+CD012161,Brunelle 1998 hypoglycaemia analysis,outside_other,outside,pooled secondary analysis,not_primary_study,1998,citation,before_search,1
+CD012161,CopenFast,outside_other,outside,randomized controlled trial in pregnancy,rct,2023,citation,before_search,2
+CD012161,DeVries 2003 intensified-basal trial,outside_other,outside,randomized controlled trial,rct,2003,citation,before_search,1
+CD012161,Garg 2005 glulisine trial,outside_other,outside,randomized controlled trial,rct,2005,citation,before_search,16
+CD012161,Glulisine end-organ clamp study,outside_other,outside,randomized glucose-clamp study,rct,2007,pubmed_pmid,before_search,1
+CD012161,GoBolus study,outside_observational,outside,prospective real-world study,nrsi,2021,citation,before_search,2
+CD012161,Heise 2017 faster-aspart pump pharmacology trial,outside_other,outside,randomized crossover pump trial,rct,2017,citation,before_search,1
+CD012161,Heise 2020 URLi comparative meal-test trial,outside_other,outside,randomized crossover meal-test trial,rct,2020,citation,before_search,1
+CD012161,Heller 1999 nocturnal-hypoglycaemia trial,outside_other,outside,randomized crossover trial,rct,1999,citation,before_search,4
+CD012161,Heller 2004 aspart hypoglycaemia trial,outside_other,outside,randomized crossover trial,rct,2004,citation,before_search,5
+CD012161,Hermansen/Vague analogue-regimen trial,outside_other,outside,randomized controlled trial,rct,2004,citation,before_search,6
+CD012161,Holleman 1997 severe-hypoglycaemia study,outside_other,outside,comparative clinical study,nrsi,1997,citation,before_search,1
+CD012161,Home 1998 short aspart trial,outside_other,outside,randomized crossover trial,rct,1998,citation,before_search,5
+CD012161,Homko 2003 aspart-lispro study,outside_other,outside,randomized crossover pharmacology study,rct,2003,citation,before_search,1
+CD012161,HypoAna trial,outside_other,outside,randomized crossover trial,rct,2014,citation,before_search,3
+CD012161,Jabłońska 2018 high-fat meal trial,outside_other,outside,randomized crossover meal study,rct,2018,citation,before_search,1
+CD012161,Kolendorf biphasic-insulin study,outside_other,outside,mixed-insulin comparative study,nrsi,2006,citation,before_search,1
+CD012161,Kotsanos 1997 quality-of-life analysis,outside_other,outside,pooled secondary analysis,not_primary_study,1997,citation,before_search,1
+CD012161,Lee 2021 hybrid-closed-loop trial,outside_other,outside,randomized crossover pump trial,rct,2021,citation,before_search,6
+CD012161,Lind 2023 real-world faster-aspart study,outside_observational,outside,retrospective database study,nrsi,2023,citation,before_search,1
+CD012161,Linnebjerg 2020 URLi pharmacology trial,outside_other,outside,randomized crossover pharmacology trial,rct,2020,citation,before_search,5
+CD012161,Mathiesen 2007 pregnancy trial,outside_other,outside,randomized controlled trial in pregnancy,rct,2007,citation,before_search,1
+CD012161,Nørgaard/Ranjan non-automated-pump trial,outside_other,outside,randomized crossover pump trial,rct,2025,citation,same_year,4
+CD012161,PRONTO-Pump,outside_other,outside,randomized pump-compatibility trial,rct,2021,citation,before_search,2
+CD012161,Perriello/Skrha 2002 lispro study,outside_other,outside,comparative trial,nrsi,2002,citation,before_search,1
+CD012161,Pfützner 1996 lispro study,outside_other,outside,comparative clinical trial,nrsi,1996,citation,before_search,2
+CD012161,Plank 2002 aspart-lispro study,outside_other,outside,randomized crossover study,rct,2002,citation,before_search,1
+CD012161,Ratner lispro hypoglycaemia study,outside_unresolved,unresolved,named multicenter trial; exact report unresolved,design_not_stated,,unknown,year_unknown,1
+CD012161,Rave 2006 glulisine meal study,outside_other,outside,randomized crossover meal study,rct,2006,citation,before_search,2
+CD012161,Schernthaner 2004 lispro-timing trial,outside_other,outside,randomized crossover trial,rct,2004,citation,before_search,1
+CD012161,Tamás 2001,outside_other,outside,randomized controlled trial,rct,2001,citation,before_search,4
+CD012161,UK Trial Group lispro trial,outside_other,outside,randomized crossover trial,rct,2000,citation,before_search,17
+CD012161,Unspecified early lispro trials,outside_unresolved,unresolved,vaguely named trial group,design_not_stated,1990,citation,before_search,1
+CD012161,Weinzimer 2008 pediatric pump trial,outside_other,outside,randomized pediatric pump trial,rct,2008,citation,before_search,1
+CD012161,van Bon 2011 pump trial,outside_other,outside,randomized pump trial,rct,2011,citation,before_search,4
+CD012751,Brodalumab phase 2 trial,outside_other,outside,randomized controlled trial,rct,2016,citation,before_search,1
+CD012751,Elford upadacitinib cohort,outside_observational,outside,retrospective cohort study,nrsi,2024,citation,before_search,1
+CD012751,GEMINI long-term safety study,outside_other,outside,open-label extension study,nrsi,2020,citation,before_search,2
+CD012751,Lemaitre 2017,outside_observational,outside,nationwide cohort study,nrsi,2017,citation,before_search,2
+CD012751,PROFILE,outside_other,outside,randomized treatment-strategy trial,rct,2024,citation,before_search,1
+CD012751,PYRAMID registry,outside_observational,outside,prospective registry,nrsi,2019,citation,before_search,1
+CD012751,Sokol fecal-microbiota-transplantation trial,outside_other,outside,randomized controlled trial,rct,2020,citation,before_search,1
+CD012751,TREAT registry,outside_observational,outside,prospective registry,nrsi,2012,citation,before_search,4
+CD012751,Ustekinumab ulcerative-colitis program,outside_wrong_population,outside,randomized controlled trial in ulcerative colitis,rct,2019,pubmed_title,before_search,1
+CD012751,VARSITY,outside_wrong_population,outside,randomized controlled trial in ulcerative colitis,rct,2019,pubmed_title,before_search,2
+CD012751,Van Assche natalizumab PML report,outside_other,outside,case report,nrsi,2005,citation,before_search,2
+CD013776,BRAVO veterans cohort,outside_observational,outside,real-world cohort,nrsi,2026,pubmed_title,same_year,1
+CD013776,Blichert-Refsgaard 2025 Danish registry study,outside_observational,outside,department-exposure registry study,nrsi,2025,citation,before_search,2
+CD013776,Burger 2009 HAL-versus-5-ALA study,outside_observational,outside,retrospective comparative study,nrsi,2009,citation,before_search,2
+CD013776,Chan 2023 UK single-center study,outside_observational,outside,single-center comparative cohort,nrsi,2023,citation,before_search,10
+CD013776,China HAL bridging study / NCT05600322,outside_other,outside,within-patient phase III detection study,nrsi,2009,pubmed_title,before_search,5
+CD013776,Chinese 450 nm blue-diode-laser trial,outside_other,outside,multicenter RCT of a different surgical intervention,rct,,unknown,year_unknown,2
+CD013776,Fukuhara 2021 person-time study,outside_observational,outside,retrospective comparative cohort,nrsi,2021,citation,before_search,2
+CD013776,HELENA study,outside_other,outside,multicenter non-inferiority RCT with different adjuvant regimens,rct,2010,response_text,before_search,10
+CD013776,Hjort 2026 Danish BCG-treated cohort,outside_observational,outside,nationwide registry cohort,nrsi,2026,citation,same_year,6
+CD013776,Hoogeveen 2023,outside_observational,outside,retrospective historical cohort,nrsi,2023,citation,before_search,5
+CD013776,Igarashi 2026 oral-5-ALA safety study,outside_observational,outside,propensity-matched comparative study,nrsi,2026,citation,same_year,1
+CD013776,Jocham 2005 HAL imaging study,outside_other,outside,prospective phase III multicenter detection study,nrsi,2005,citation,before_search,2
+CD013776,Kelloniemi 2021 repeated-5-ALA trial,outside_other,outside,multicenter RCT of repeated PDD use,rct,2021,citation,before_search,2
+CD013776,Kobayashi 2023 oral-5-ALA study,outside_observational,outside,propensity-matched cohort,nrsi,2023,citation,before_search,4
+CD013776,Marquardt 2022 extended-TURBT study,outside_observational,outside,retrospective monocentric cohort,nrsi,2022,citation,before_search,2
+CD013776,Matsushita 2025 older-adult oral-5-ALA study,outside_observational,outside,retrospective propensity-matched cohort,nrsi,2025,citation,before_search,2
+CD013776,Miyake 2023 experienced-institute study,outside_observational,outside,multicenter propensity-matched cohort,nrsi,2023,citation,before_search,6
+CD013776,Naito Japanese multicenter RCT,outside_unresolved,unresolved,named RCT; exact report unresolved,rct,,unknown,year_unknown,1
+CD013776,US blue-light cystoscopy registry (Daneshmand 2018; Ladi-Seyedian 2024),outside_observational,outside,prospective multicenter registry,nrsi,2018,citation,before_search,3
+CD013776,Watanabe 2021 residual-cancer study,outside_observational,outside,retrospective single-center study,nrsi,2021,citation,before_search,1
+CD015136,Aguiar 2018 diabetes trial,outside_other,outside,hybrid-care RCT,rct,2018,citation,before_search,3
+CD015136,Al Ammari 2021 telepharmacy anticoagulation clinic,outside_observational,outside,uncontrolled service evaluation,nrsi,2021,citation,before_search,3
+CD015136,Alanazi 2022 virtual anticoagulation study,outside_other,outside,crossover comparative study,nrsi,2022,citation,before_search,1
+CD015136,Atrium Health HIV specialty-pharmacy cohort,outside_observational,outside,retrospective cohort,nrsi,,unknown,year_unknown,1
+CD015136,Australian rural-hospital virtual-pharmacy stepped-wedge trial,outside_unresolved,unresolved,hospital-based stepped-wedge trial,nrsi,,unknown,year_unknown,1
+CD015136,Bandiera 2024 (OpTAT),outside_other,outside,hybrid-care RCT,rct,2024,citation,before_search,1
+CD015136,Barbanel 2003 asthma trial,outside_other,outside,small hybrid-care RCT,rct,2003,citation,before_search,5
+CD015136,Better Outcomes for Everybody respiratory trial,outside_other,outside,community-pharmacy RCT/protocol,registration_or_protocol_only,,unknown,year_unknown,2
+CD015136,Brasen 2019 home-warfarin trial,outside_other,outside,RCT,rct,2019,citation,before_search,2
+CD015136,Butt 2016 diabetes intervention,outside_other,outside,predominantly face-to-face RCT,rct,2016,citation,before_search,1
+CD015136,CELESTE (NCT06108674),outside_other,outside,ongoing RCT,registration_or_protocol_only,,registry_only_no_pubmed,year_unknown,2
+CD015136,Carter 2018 (ICARE),outside_other,outside,cluster RCT,rct,2018,citation,before_search,5
+CD015136,Chaemkiri 2026 post-stroke trial,outside_other,outside,RCT published after the review search,rct,2026,citation,after_search,2
+CD015136,Charrois Rural RxACTION trial,outside_other,outside,community-pharmacist RCT with in-person care,rct,2011,response_text,before_search,1
+CD015136,Chiang Mai postal-warfarin study,outside_observational,outside,retrospective cohort,nrsi,,unknown,year_unknown,2
+CD015136,Choe 2005 diabetes study,outside_other,outside,hybrid-care RCT,rct,2005,citation,before_search,1
+CD015136,Choudhry 2018 (STIC2IT),outside_other,outside,cluster RCT,rct,2018,citation,before_search,13
+CD015136,Cohen 2019/2020 diabetes-depression telehealth trial,outside_other,outside,RCT with nurse-led telehealth comparator,rct,2019,citation,before_search,2
+CD015136,Cooney/Drawz 2015 CKD trial,outside_other,outside,pragmatic RCT,rct,2015,citation,before_search,8
+CD015136,D-PATH pharmacist diabetes pathway,outside_other,outside,ongoing community-pharmacy trial,registration_or_protocol_only,,unknown,year_unknown,1
+CD015136,FRIEND diabetes trial,outside_other,outside,RCT without a clear pharmacist-led remote intervention,rct,2022,pubmed_title,before_search,1
+CD015136,Fox 2025 heart-failure telehealth study,outside_observational,outside,nonrandomized controlled study,nrsi,2025,citation,same_year,7
+CD015136,Gamal 2025 (Kidney Health app),cochrane_awaiting,cochrane_awaiting,RCT,rct,2025,citation,same_year,1
+CD015136,Gammaitoni 2000 palliative pharmaceutical-care trial,outside_other,outside,RCT,rct,2000,citation,before_search,1
+CD015136,Gay 2006 pediatric diabetes telecare trial,outside_other,outside,RCT,rct,2006,citation,before_search,2
+CD015136,Gerber 2023 diabetes mHealth trial,outside_other,outside,multicomponent RCT,rct,2023,citation,before_search,10
+CD015136,Gossenheimer 2023 (TPCDT; NCT05380596),cochrane_awaiting,cochrane_awaiting,RCT protocol,registration_or_protocol_only,2023,citation,before_search,1
+CD015136,Greenwood 2015 diabetes telehealth trial,outside_other,outside,RCT without a clear pharmacist-led remote intervention,rct,2015,citation,before_search,1
+CD015136,Hale 2016 MedSentry heart-failure trial,outside_other,outside,pilot RCT without pharmacist-led care,rct,2016,citation,before_search,2
+CD015136,Hedegaard 2015 hypertension adherence trial,outside_other,outside,hybrid-care RCT,rct,2015,citation,before_search,3
+CD015136,Hospital versus online anticoagulation-clinic cohort,outside_observational,outside,comparative cohort,nrsi,2018,pubmed_title,before_search,1
+CD015136,India pharmacist-psychiatrist depression trial,outside_other,outside,in-person collaborative-care RCT,rct,2025,pubmed_title,same_year,1
+CD015136,Ishani interprofessional CKD telehealth trial,outside_other,outside,multidisciplinary RCT,rct,,unknown,year_unknown,1
+CD015136,Jarab 2012 diabetes trial,outside_other,outside,hybrid-care RCT,rct,2012,citation,before_search,2
+CD015136,Karaoui 2021 anticoagulation transitions trial,outside_other,outside,post-discharge RCT,rct,2021,citation,before_search,3
+CD015136,Kennelty 2021 remote clinical-pharmacy trial,outside_other,outside,cluster RCT,rct,2021,citation,before_search,3
+CD015136,Kooij 2016 (TelCIP),outside_other,outside,cluster RCT,rct,2016,citation,before_search,1
+CD015136,Kwon and Denomme 2024 heart-failure study,outside_observational,outside,retrospective single-arm study,nrsi,2024,citation,before_search,2
+CD015136,Lau 2022 (TECHNOMED),outside_other,outside,RCT,rct,2022,citation,before_search,4
+CD015136,Li 2022 hypertension telemedicine pilot,outside_observational,outside,prospective nonrandomized cohort,nrsi,2022,citation,before_search,8
+CD015136,Looney 2026 oral-anticancer monitoring trial,outside_other,outside,randomized study published after the review search,rct,2026,citation,after_search,1
+CD015136,Magid 2013 Heart360 hypertension trial,outside_other,outside,RCT,rct,2013,citation,before_search,1
+CD015136,Margolis 2022 (HyperLink 3),outside_other,outside,pragmatic cluster RCT,rct,2022,citation,before_search,7
+CD015136,Maxwell 2016 veteran diabetes telehealth study,outside_observational,outside,comparative service evaluation,nrsi,2016,citation,before_search,1
+CD015136,Mehos 2000 hypertension trial,outside_other,outside,small RCT,rct,2000,citation,before_search,4
+CD015136,Missouri telephonic asthma medication-review pilot,outside_unresolved,unresolved,pilot comparative study,nrsi,2021,pubmed_title,before_search,1
+CD015136,Murray 2007 heart-failure adherence trial,outside_other,outside,hybrid-care RCT,rct,2007,citation,before_search,2
+CD015136,NCT00869076 pharmacist diabetes-management trial,outside_other,outside,RCT with unclear remote delivery,rct,,registry_only_no_pubmed,year_unknown,1
+CD015136,NCT01270594 COPD telepharmacy pilot,outside_other,outside,pilot RCT,rct,,registry_only_no_pubmed,year_unknown,2
+CD015136,NCT01534559 post-discharge medicines-management trial,outside_other,outside,RCT,rct,,registry_only_no_pubmed,year_unknown,1
+CD015136,NPS MedicineWise heart-failure app pilot,outside_other,outside,pilot RCT,rct,2023,pubmed_title,before_search,1
+CD015136,Norouzi 2023 tele-visit study,outside_observational,outside,before-after study without pharmacist-specific delivery,nrsi,2023,citation,before_search,5
+CD015136,Norway chronic-condition telemedicine trial,outside_other,outside,pragmatic RCT without pharmacist-specific delivery,rct,,unknown,year_unknown,1
+CD015136,Nuttall 2024 remote-pharmacist ACO cohort,outside_observational,outside,retrospective comparative cohort,nrsi,2024,citation,before_search,2
+CD015136,O'Connor 2014 diabetes telephone-outreach trial,outside_other,outside,pragmatic RCT with mixed professional delivery,rct,2014,citation,before_search,4
+CD015136,Odegard 2005 poorly controlled diabetes trial,outside_other,outside,hybrid-care RCT,rct,2005,citation,before_search,7
+CD015136,Older-adult pharmacist home-televisit trial,outside_unresolved,unresolved,two-site cluster RCT,rct,,unknown,year_unknown,1
+CD015136,Poonprapai 2022 diabetes app trial,outside_other,outside,RCT,rct,2022,citation,before_search,1
+CD015136,Qian 2025 (Alfalfa app),cochrane_awaiting,cochrane_awaiting,RCT,rct,2025,citation,same_year,7
+CD015136,Rickles 2005 antidepressant telemonitoring trial,outside_other,outside,RCT,rct,2005,citation,before_search,1
+CD015136,Rural centralized pharmacist-telehealth pilot,outside_observational,outside,uncontrolled pilot,nrsi,2026,pubmed_title,after_search,2
+CD015136,"Rural telepharmacy medication-use quality study, 2013-2019",outside_observational,outside,comparative observational study,nrsi,2013,citation,before_search,1
+CD015136,SMART app-assisted warfarin home-management trial,outside_other,outside,RCT protocol,registration_or_protocol_only,2021,pubmed_title,before_search,2
+CD015136,Salvo and Brooks 2012 diabetes study,outside_observational,outside,retrospective comparative cohort,nrsi,2012,citation,before_search,1
+CD015136,Saudi warfarin telepharmacy cohort,outside_observational,outside,retrospective cohort,nrsi,2024,response_text,before_search,1
+CD015136,Seamon 2021 rural diabetes telemedicine program,outside_observational,outside,program evaluation,nrsi,2021,citation,before_search,1
+CD015136,Spanish HIV Virtual Hospital trial,outside_other,outside,RCT,rct,2011,pubmed_title,before_search,1
+CD015136,Spanish HIV teleconsultation and home-delivery cohort,outside_observational,outside,cohort study,nrsi,,unknown,year_unknown,2
+CD015136,Swiss TBC-HTA trial,outside_unresolved,unresolved,named hybrid telehealth trial,design_not_stated,,unknown,year_unknown,1
+CD015136,TELnet@NRW,outside_other,outside,stepped-wedge cluster RCT without pharmacist-specific delivery,rct,,unknown,year_unknown,1
+CD015136,Taiwan digital HBPM case-management study,outside_observational,outside,nationwide observational study,nrsi,2025,pubmed_title,same_year,1
+CD015136,Three-arm diabetes specialist nurse telecare trial,outside_unresolved,unresolved,named only by intervention and design,design_not_stated,,unknown,year_unknown,1
+CD015136,Tsuyuki 2015 RxACTION trial,outside_other,outside,face-to-face pharmacist RCT,rct,2015,citation,before_search,1
+CD015136,"UAE multifactorial pharmacist intervention, n=192",outside_other,outside,hybrid-care RCT,rct,2024,pubmed_title,before_search,2
+CD015136,University telepharmacist chronic-care pilot,outside_observational,outside,uncontrolled pilot,nrsi,,unknown,year_unknown,1
+CD015136,Video versus face-to-face anticoagulation counseling trial,outside_other,outside,RCT,rct,2015,pubmed_title,before_search,1
+CD015136,Wang 2022 diabetes and hypertension trial,outside_other,outside,post-discharge RCT,rct,2022,citation,before_search,5
+CD015136,Wang 2024 heart-failure management trial,outside_other,outside,multicenter RCT,rct,2024,citation,before_search,4
+CD015136,Wang 2026 remote-warfarin trial,outside_other,outside,RCT published after the review search,rct,2026,citation,after_search,1
+CD015136,Wolverton 2026 hypertension telehealth cohort,outside_observational,outside,retrospective comparative cohort,nrsi,2026,citation,after_search,1
+CD015136,Wu 2025 breast-cancer remote follow-up trial,outside_other,outside,RCT published after the review search,rct,2025,citation,same_year,3
+CD015136,Zhai 2020 hypertension text-messaging trial,outside_other,outside,RCT led by pharmacy students,rct,2020,citation,before_search,1
+CD015136,Zhang 2021 ambulatory cancer-pain trial,outside_other,outside,RCT,rct,2021,citation,before_search,2
+CD015136,Zhu 2021 internet-based warfarin trial,outside_other,outside,multicenter RCT,rct,2021,citation,before_search,5
+CD015136,Zillich 2014 home-health MTM trial,outside_other,outside,pragmatic RCT,rct,2014,citation,before_search,2
+CD015156,2025 quadriceps-release rehabilitation cohort,outside_observational,outside,retrospective cohort,nrsi,2025,citation,same_year,3
+CD015156,Abo Gazya 2014 shock-wave-versus-interferential study,outside_other,outside,comparative intervention study,nrsi,2014,citation,before_search,6
+CD015156,Anterior inferior iliac spine avulsion five-case series,outside_observational,outside,case series,nrsi,2015,pubmed_title,before_search,1
+CD015156,Bezuglov 2020 youth-soccer cohort,outside_observational,outside,retrospective cohort,nrsi,2020,citation,before_search,6
+CD015156,Bourke custom-orthotic study,unresolved,unresolved,reported orthotic comparison,nrsi,,unknown,year_unknown,2
+CD015156,Canale and Williams 1992 Iselin-disease series,outside_observational,outside,case series,nrsi,1992,citation,before_search,1
+CD015156,Carl 2025 (NCT01826071),cochrane_ongoing,cochrane_ongoing,registered three-arm RCT,registration_or_protocol_only,2025,citation,same_year,1
+CD015156,Clancy and Foltz 1976 iliac-apophysitis series,outside_observational,outside,case series,nrsi,1976,citation,before_search,3
+CD015156,Danneberg 2017 autologous-conditioned-plasma cases,outside_observational,outside,two-patient case report,nrsi,2017,citation,before_search,2
+CD015156,Duperron 2016 cast-immobilization cohort,outside_observational,outside,retrospective cohort,nrsi,2016,citation,before_search,4
+CD015156,Egorova 2025 osteopathic-treatment study,outside_other,outside,randomized study,rct,2025,citation,same_year,2
+CD015156,Emelin 2025 iontophoresis/interferential-therapy study,outside_other,outside,randomized three-group study,rct,2025,citation,same_year,3
+CD015156,Guszczyn 2023 LR-PRP cohort,outside_observational,outside,prospective cohort,nrsi,2023,citation,before_search,11
+CD015156,Guszczyn 2024 LR-PRP duration study,outside_observational,outside,observational treatment study,nrsi,2024,citation,before_search,11
+CD015156,Ikeda 2026 passive-movement experiment,outside_other,outside,randomized within-person experiment,rct,2026,citation,after_search,1
+CD015156,Iliac-crest apophysitis bone-stimulation case report,outside_observational,outside,two-patient case report,nrsi,,unknown,year_unknown,1
+CD015156,Kaya 2013 long-term Osgood-Schlatter study,outside_observational,outside,comparative cohort,nrsi,2013,citation,before_search,1
+CD015156,Kimura 2019 greater-trochanter series,outside_observational,outside,four-patient case series,nrsi,2019,citation,before_search,5
+CD015156,Krommes 2025 SOGOOD trial,cochrane_ongoing,cochrane_ongoing,RCT reported as a conference abstract,rct,2025,citation,same_year,26
+CD015156,Levine and Kashyap 1981 conservative-treatment study,outside_observational,outside,older comparative study,nrsi,1981,citation,before_search,2
+CD015156,Lohrer 2012 Osgood-Schlatter ESWT study,outside_observational,outside,retrospective pilot study,nrsi,2012,citation,before_search,9
+CD015156,Lohrer 2015 calcaneal-apophysitis ESWT study,outside_observational,outside,case series,nrsi,2015,citation,before_search,1
+CD015156,Micheli and Ireland 1987 calcaneal-apophysitis series,outside_observational,outside,retrospective case series,nrsi,1987,citation,before_search,1
+CD015156,NCT06993363 Osgood-Schlatter kinesiotaping trial,outside_other,outside,registered RCT,registration_or_protocol_only,,registry_only_no_pubmed,year_unknown,2
+CD015156,Nikpay 2026 Iselin-disease cohort,outside_observational,outside,prospective nonrandomized cohort,nrsi,2026,citation,after_search,5
+CD015156,Rectus-femoris-origin avulsion seven-case series,outside_observational,outside,case series,nrsi,,unknown,year_unknown,2
+CD015156,Sailly 2015 pubic-apophysitis series,outside_observational,outside,retrospective case series,nrsi,2015,citation,before_search,1
+CD015156,Shafshak and Amer 2023 focused-ESWT series,outside_observational,outside,retrospective case series,nrsi,2023,citation,before_search,6
+CD015156,Sullivan 2025 iliac-crest injury case,outside_observational,outside,case report,nrsi,2025,citation,same_year,7
+CD015156,Sylvester and Hennrikus 2015 Iselin-disease series,outside_observational,outside,retrospective case series,nrsi,2015,citation,before_search,9
+CD015156,Thapa 2025 PRP-versus-dextrose study,outside_observational,outside,retrospective comparative cohort,nrsi,2025,citation,same_year,13
+CD015156,Valentino 2012 Sinding-Larsen-Johansson case,outside_observational,outside,case report,nrsi,2012,citation,before_search,8
+CD015156,Volpi 2021 lesser-trochanter avulsion series,outside_observational,outside,retrospective case series,nrsi,2021,citation,before_search,1
+CD015156,Vomer 2026 iliac-apophysitis case,outside_observational,outside,case report,nrsi,2026,citation,after_search,4
+CD015156,Yachaoui 2024 calcaneal-apophysitis case,outside_observational,outside,case report,nrsi,2024,citation,before_search,1
+CD015156,Young and Safran 2015 greater-trochanter case,outside_observational,outside,case report,nrsi,2015,citation,before_search,4
+CD015156,van Leeuwen 2021 general-practice cohort,outside_observational,outside,retrospective cohort,nrsi,2021,citation,before_search,1
+CD015186,2024 GATT prior-failed-surgery study,outside_observational,outside,retrospective cohort,nrsi,2024,citation,before_search,2
+CD015186,ABiC angle-closure study,outside_observational,outside,observational study,nrsi,2024,pubmed_title,before_search,2
+CD015186,ABiC injection-comparison study,outside_observational,outside,comparative cohort,nrsi,2026,response_text,after_search,1
+CD015186,Aktas 2019 Prolene GATT study,outside_observational,outside,retrospective cohort,nrsi,2019,citation,before_search,3
+CD015186,Aktas 2022 GATT study,outside_observational,outside,retrospective cohort,nrsi,2022,citation,before_search,1
+CD015186,Arnljots 2021 KDB-versus-iStent inject study,outside_observational,outside,retrospective comparison,nrsi,2021,citation,before_search,1
+CD015186,Ben Haim GATT study,outside_observational,outside,retrospective cohort,nrsi,2025,response_text,same_year,7
+CD015186,Berlin Trabectome study,outside_observational,outside,observational study,nrsi,2017,pubmed_title,before_search,2
+CD015186,COMPARE Hydrus-versus-two-iStent trial,outside_other,outside,RCT,rct,2019,pubmed_title,before_search,20
+CD015186,Canaloplasty color-Doppler study,outside_observational,outside,prospective study,nrsi,2024,response_text,before_search,1
+CD015186,Chee Hydrus study,outside_observational,outside,observational study,nrsi,2021,pubmed_title,before_search,2
+CD015186,Chen ab-interno trabeculotomy study,outside_observational,outside,comparative cohort,nrsi,2020,response_text,before_search,1
+CD015186,Chinese Trabectome study,outside_observational,outside,observational study,nrsi,2018,pubmed_pmid,before_search,5
+CD015186,Dominican KDB study,outside_observational,outside,observational study,nrsi,2025,pubmed_title,same_year,1
+CD015186,Dorairaj KDB multicenter study,outside_observational,outside,retrospective study,nrsi,2018,pubmed_pmid,before_search,10
+CD015186,Dorairaj KDB-versus-iStent endothelial study,outside_observational,outside,fellow-eye comparison,nrsi,2018,pubmed_title,before_search,2
+CD015186,EVOLVE OMNI trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,,registry_only_no_pubmed,year_unknown,2
+CD015186,FGB Hydrus registry study,outside_observational,outside,registry study,nrsi,2025,pubmed_pmid,same_year,1
+CD015186,Fan Gaskin 2024 iStent inject trial,outside_other,outside,RCT,rct,2024,citation,before_search,6
+CD015186,Faria GATT study,outside_observational,outside,observational study,nrsi,2019,pubmed_pmid,before_search,2
+CD015186,Fea 2010 first-generation iStent trial,outside_other,outside,RCT,rct,2010,citation,before_search,8
+CD015186,Four-year GATT outcomes study,outside_observational,outside,case series,nrsi,2023,response_text,before_search,11
+CD015186,Francis Trabectome study,outside_observational,outside,observational study,nrsi,2008,pubmed_title,before_search,1
+CD015186,GATT advanced-glaucoma study,outside_observational,outside,retrospective cohort,nrsi,2019,response_text,before_search,5
+CD015186,GATT after prior glaucoma surgery study,outside_observational,outside,retrospective cohort,nrsi,2023,pubmed_title,before_search,2
+CD015186,GATT after vitreoretinal surgery study,outside_observational,outside,retrospective cohort,nrsi,2020,response_text,before_search,2
+CD015186,GATT congenital-glaucoma study,outside_observational,outside,retrospective cohort,nrsi,2024,response_text,before_search,2
+CD015186,GATT resistant-glaucoma study,outside_observational,outside,retrospective cohort,nrsi,2021,pubmed_pmid,before_search,6
+CD015186,GATT severity-comparison study,outside_observational,outside,comparative cohort,nrsi,,unknown,year_unknown,11
+CD015186,GATT steroid-induced/uveitic study,outside_observational,outside,retrospective cohort,nrsi,2019,pubmed_pmid,before_search,1
+CD015186,GATT-versus-trabeculectomy study,outside_observational,outside,comparative cohort,nrsi,2024,response_text,before_search,1
+CD015186,Gallardo ab-interno canaloplasty study,outside_observational,outside,observational study,nrsi,2022,pubmed_pmid,before_search,4
+CD015186,Grabska-Liberek OMNI study,outside_observational,outside,observational study,nrsi,2021,pubmed_pmid,before_search,1
+CD015186,Grover ab-interno canaloplasty study,outside_observational,outside,prospective study,nrsi,2025,pubmed_title,same_year,4
+CD015186,Grover foundational GATT study,outside_observational,outside,retrospective cohort,nrsi,2014,pubmed_title,before_search,10
+CD015186,Guedes iStent study,outside_observational,outside,observational study,nrsi,2019,response_text,before_search,1
+CD015186,HORIZON,outside_other,outside,RCT,rct,2018,pubmed_title,before_search,29
+CD015186,HYDRUS II,outside_other,outside,RCT,rct,2015,response_text,before_search,14
+CD015186,High-IOP Trabectome study,outside_observational,outside,prospective cohort,nrsi,2017,pubmed_pmid,before_search,8
+CD015186,Holmes Hydrus study,outside_observational,outside,observational study,nrsi,2022,pubmed_title,before_search,5
+CD015186,Hooshmand iStent study,outside_observational,outside,observational study,nrsi,2019,response_text,before_search,1
+CD015186,Hydrus explant study,outside_observational,outside,case series,nrsi,2024,response_text,before_search,1
+CD015186,Hydrus triple-procedure study,outside_observational,outside,observational study,nrsi,2026,response_text,after_search,1
+CD015186,Hydrus-versus-OMNI study,outside_observational,outside,comparative cohort,nrsi,2022,pubmed_pmid,before_search,1
+CD015186,INTEGRITY iStent-infinite-versus-Hydrus trial,outside_other,outside,RCT,rct,2025,pubmed_title,same_year,10
+CD015186,IRIS Registry OMNI study,outside_observational,outside,registry study,nrsi,2024,pubmed_title,before_search,3
+CD015186,Indian KDB study,outside_observational,outside,observational study,nrsi,2025,pubmed_pmid,same_year,2
+CD015186,Jablonska Hydrus study,outside_observational,outside,observational study,nrsi,,unknown,year_unknown,1
+CD015186,Japanese KDB study,outside_observational,outside,observational study,nrsi,2022,pubmed_pmid,before_search,2
+CD015186,Jea Trabectome-versus-trabeculectomy study,outside_observational,outside,retrospective comparison,nrsi,2012,response_text,before_search,5
+CD015186,Jea exfoliation-versus-POAG Trabectome study,outside_observational,outside,prospective cohort,nrsi,2012,response_text,before_search,6
+CD015186,Jordan Trabectome study,outside_observational,outside,case series,nrsi,2013,pubmed_pmid,before_search,2
+CD015186,Juvenile-onset Trabectome study,outside_observational,outside,retrospective cohort,nrsi,2018,response_text,before_search,2
+CD015186,KDB high-myopia study,outside_observational,outside,matched cohort,nrsi,2023,pubmed_pmid,before_search,4
+CD015186,KDB mid-term outcomes study,outside_observational,outside,observational study,nrsi,2023,pubmed_pmid,before_search,3
+CD015186,KDB outcome-predictor study,outside_observational,outside,retrospective cohort,nrsi,2021,pubmed_pmid,before_search,4
+CD015186,"Katz one-, two-, or three-iStent study",outside_other,outside,randomized trial,rct,2015,pubmed_title,before_search,1
+CD015186,Khaimi ab-interno canaloplasty study,outside_observational,outside,case series,nrsi,2026,pubmed_title,after_search,1
+CD015186,Klabe standalone OMNI study,outside_observational,outside,prospective study,nrsi,2021,response_text,before_search,1
+CD015186,Koerber/Ondrejka ab-interno canaloplasty study,outside_observational,outside,case series,nrsi,2022,pubmed_pmid,before_search,3
+CD015186,Komzak Hydrus study,outside_observational,outside,observational study,nrsi,2025,pubmed_pmid,same_year,3
+CD015186,Kondo Trabectome comparison,outside_observational,outside,comparative cohort,nrsi,2018,pubmed_title,before_search,1
+CD015186,LASS endothelial-cell post hoc study,outside_other,outside,post hoc primary-data analysis,not_primary_study,2022,pubmed_title,before_search,3
+CD015186,Laroche Hydrus study,outside_observational,outside,observational study,nrsi,2022,response_text,before_search,1
+CD015186,Laroche/Adebayo KDB Black-patient cohort,outside_observational,outside,retrospective cohort,nrsi,2020,pubmed_pmid,before_search,4
+CD015186,Lee 2019 KDB-versus-iStent study,outside_observational,outside,retrospective comparison,nrsi,2019,citation,before_search,2
+CD015186,Long-term Trabectome study,outside_observational,outside,long-term cohort,nrsi,2016,pubmed_pmid,before_search,3
+CD015186,MAGIC iTrack-versus-OMNI trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,,registry_only_no_pubmed,year_unknown,1
+CD015186,Maheshwari 2026 GATT-versus-microhook study,outside_observational,outside,comparative cohort,nrsi,2026,citation,after_search,1
+CD015186,Martinez-de-la-Casa OMNI study,outside_observational,outside,observational study,nrsi,2021,pubmed_pmid,before_search,1
+CD015186,Mayo Clinic Trabectome study,outside_observational,outside,case series,nrsi,2013,response_text,before_search,6
+CD015186,Miller KDB uveitic-glaucoma study,outside_observational,outside,case series,nrsi,2022,response_text,before_search,1
+CD015186,Minckler Trabectome study,outside_observational,outside,case series,nrsi,2005,response_text,before_search,4
+CD015186,Morita iStent study,outside_observational,outside,observational study,nrsi,2024,response_text,before_search,1
+CD015186,Nishida 2026 trabeculotomy study,outside_observational,outside,observational study,nrsi,2026,citation,after_search,1
+CD015186,OMNI superior-versus-inferior study,outside_observational,outside,comparative cohort,nrsi,,registry_only_no_pubmed,year_unknown,5
+CD015186,OMNI trainee-surgeon study,outside_observational,outside,retrospective cohort,nrsi,2021,pubmed_pmid,before_search,1
+CD015186,OMNI-after-iStent study,outside_observational,outside,case series,nrsi,2025,response_text,same_year,1
+CD015186,Phaco-GATT optimization study,outside_observational,outside,comparative cohort,nrsi,2025,response_text,same_year,1
+CD015186,Polish canaloplasty cohort,outside_observational,outside,observational study,nrsi,2024,pubmed_title,before_search,3
+CD015186,Qiao GATT-versus-KDB study,outside_observational,outside,comparative cohort,nrsi,2021,pubmed_title,before_search,2
+CD015186,ROMEO OMNI study,outside_observational,outside,retrospective multicenter study,nrsi,,registry_only_no_pubmed,year_unknown,15
+CD015186,STREAMLINE canaloplasty cohort,outside_observational,outside,prospective study,nrsi,2023,pubmed_title,before_search,1
+CD015186,STREAMLINE postoperative-outcomes study,outside_observational,outside,post hoc primary-data analysis,not_primary_study,2025,pubmed_title,same_year,1
+CD015186,Salimi/Otarola Hydrus real-world cohort,outside_observational,outside,retrospective cohort,nrsi,2022,pubmed_title,before_search,2
+CD015186,Salinas KDB study,outside_observational,outside,retrospective cohort,nrsi,2021,pubmed_title,before_search,7
+CD015186,Seven-year iStent follow-up study,outside_observational,outside,long-term cohort,nrsi,2024,response_text,before_search,1
+CD015186,Sharma juvenile-onset GATT study,outside_observational,outside,retrospective cohort,nrsi,,unknown,year_unknown,4
+CD015186,Sieck/Wakil KDB study,outside_observational,outside,retrospective cohort,nrsi,2018,pubmed_pmid,before_search,7
+CD015186,Swedish Microinvasive Glaucoma Surgery Study,cochrane_ongoing,cochrane_ongoing,RCT,rct,2019,pubmed_pmid,before_search,4
+CD015186,Synergy iStent inject study,outside_observational,outside,prospective study,nrsi,2014,pubmed_pmid,before_search,2
+CD015186,TRAB360 study,outside_observational,outside,retrospective cohort,nrsi,2019,pubmed_title,before_search,1
+CD015186,TRIDENT OMNI-versus-iStent trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,,registry_only_no_pubmed,year_unknown,1
+CD015186,Toneatto OMNI mid-term study,outside_observational,outside,observational study,nrsi,2022,pubmed_title,before_search,2
+CD015186,Trabectome IOP-tertile study,outside_observational,outside,retrospective cohort,nrsi,,unknown,year_unknown,1
+CD015186,Trabectome after failed surgery study,outside_observational,outside,retrospective cohort,nrsi,2014,pubmed_pmid,before_search,2
+CD015186,Trabectome angle-closure study,outside_observational,outside,observational study,nrsi,2025,pubmed_pmid,same_year,1
+CD015186,Trabectome race-outcomes study,outside_observational,outside,retrospective cohort,nrsi,2018,pubmed_title,before_search,1
+CD015186,Trabectome steroid-response study,outside_observational,outside,retrospective cohort,nrsi,2016,pubmed_pmid,before_search,2
+CD015186,Two-iStent-versus-SLT trial,outside_other,outside,RCT,rct,,registry_only_no_pubmed,year_unknown,1
+CD015186,Two-iStent-versus-prostaglandin trial,outside_other,outside,RCT,rct,2019,pubmed_title,before_search,9
+CD015186,Two-or-three-iStent standalone study,outside_observational,outside,prospective study,nrsi,,unknown,year_unknown,1
+CD015186,US iStent pivotal trial,outside_other,outside,RCT,rct,2010,pubmed_title,before_search,12
+CD015186,Ustaoglu/Kanclerz iStent cohort,outside_observational,outside,prospective cohort,nrsi,2020,pubmed_title,before_search,4
+CD015186,Vasu six-year KDB study,outside_observational,outside,long-term cohort,nrsi,2024,pubmed_title,before_search,2
+CD015186,Wan phaco-GATT study,outside_observational,outside,retrospective cohort,nrsi,2023,response_text,before_search,3
+CD015186,Wang juvenile-onset GATT study,outside_observational,outside,retrospective cohort,nrsi,2020,response_text,before_search,3
+CD015186,Weisch Hydrus study,outside_observational,outside,observational study,nrsi,2025,response_text,same_year,1
+CD015186,Yalinbas suture-trabeculotomy comparison,outside_observational,outside,retrospective comparison,nrsi,2020,pubmed_title,before_search,1
+CD015186,iStent infinite pivotal study,outside_observational,outside,prospective study,nrsi,,unknown,year_unknown,2
+CD015186,iStent inject pivotal trial,outside_other,outside,RCT,rct,2019,pubmed_title,before_search,26
+CD015186,iStent inject-versus-medication trial,outside_other,outside,RCT,rct,2014,pubmed_title,before_search,6
+CD015186,iTrack canaloplasty registry study,outside_observational,outside,registry study,nrsi,2026,pubmed_title,after_search,3
+CD015186,iTrack-versus-iStent study,outside_observational,outside,comparative cohort,nrsi,2026,response_text,after_search,1
+CD015264,Allen 2007 Guatemalan infant fortification trial,outside_other,outside,randomized feeding trial reported as a conference abstract,rct,2007,citation,before_search,6
+CD015264,Chandelia 2012 anemia trial,cochrane_awaiting,cochrane_awaiting,RCT,rct,2012,citation,before_search,1
+CD015264,Chandyo maternal B12 supplementation trial,outside_other,outside,maternal-supplementation RCT,rct,2023,pubmed_title,before_search,2
+CD015264,Crump and Tully 1955 growth-failure study,outside_other,outside,controlled study,nrsi,1955,citation,before_search,2
+CD015264,Downing 1950 premature-infant study,outside_other,outside,controlled study,nrsi,1950,citation,before_search,1
+CD015264,Hendren 2016 methyl-B12 autism trial,outside_other,outside,subcutaneous-injection RCT,rct,2016,citation,before_search,5
+CD015264,Indian Bacopa-plus-micronutrient schoolchild trial,outside_other,outside,multi-ingredient RCT,rct,2017,pubmed_title,before_search,1
+CD015264,Indian Pediatrics parenteral-versus-oral B12 anemia trial,outside_other,outside,active-comparator RCT,rct,2022,response_text,before_search,1
+CD015264,Kenya Child Nutrition Project feeding trial,outside_other,outside,cluster-randomized feeding trial,rct,2003,response_text,before_search,2
+CD015264,Kvestad 2017 Nepalese B12-status cohort,outside_observational,outside,longitudinal cohort,nrsi,2017,citation,before_search,1
+CD015264,Louwman/van Dusseldorp preschool B-vitamin trial,outside_other,outside,multi-vitamin RCT,rct,2014,pubmed_title,before_search,1
+CD015264,MATCOBIND maternal B12 trial,outside_other,outside,maternal-supplementation RCT protocol,registration_or_protocol_only,2020,response_text,before_search,1
+CD015264,Mackay 1956 protein-deficient-child trial,cochrane_awaiting,cochrane_awaiting,quasi-randomized trial,quasi_rct,1956,citation,before_search,4
+CD015264,Montoye 1955 young-boy growth and fitness study,outside_other,outside,controlled study,nrsi,1955,citation,before_search,4
+CD015264,NCT06100146 adolescent fortified-flour trial,outside_other,outside,ongoing RCT,registration_or_protocol_only,2026,pubmed_via_registry_id,after_search,2
+CD015264,Ndeezi 2011 Ugandan HIV micronutrient trial,outside_other,outside,multi-micronutrient RCT,rct,2011,citation,before_search,3
+CD015264,Nigerian nephrotic-syndrome B-vitamin trial,outside_other,outside,combination-supplement RCT,rct,2025,pubmed_title,same_year,11
+CD015264,Rascoff 1951 premature-infant study,outside_other,outside,comparative study,nrsi,1951,citation,before_search,4
+CD015264,Sezer 2018 oral-versus-parenteral B12 trial,outside_other,outside,active-comparator trial,nrsi,2018,citation,before_search,3
+CD015264,Sheng 2019 complementary-feeding trial,outside_other,outside,cluster-randomized feeding trial,rct,2019,citation,before_search,3
+CD015264,Spies 1952 nutritive-failure study,outside_other,outside,controlled study,nrsi,1952,citation,before_search,3
+CD015264,Srinivasan 2016 maternal B12 trial,outside_other,outside,maternal-supplementation RCT,rct,2016,citation,before_search,2
+CD015264,Sublingual-versus-intramuscular pediatric B12 trial,outside_other,outside,active-comparator trial,nrsi,2026,pubmed_pmid,after_search,2
+CD015264,Wetzel 1949/1952 growth-failure studies,outside_other,outside,controlled supplementation studies,nrsi,1952,citation,before_search,4
+CD015264,Wilde 1952 Aleut schoolchild growth study,outside_other,outside,controlled study,nrsi,1952,citation,before_search,1
+CD015898,Arslan 2004 transfusion-volume study,outside_other,outside,comparative study,nrsi,2004,citation,before_search,1
+CD015898,Atilla 2017 single-unit transfusion study,outside_other,outside,comparative study,nrsi,2017,citation,before_search,2
+CD015898,Balegar 2011 neonatal transfusion study,outside_other,outside,neonatal comparative study,nrsi,2011,citation,before_search,1
+CD015898,Bell 2005 neonatal transfusion trial,outside_other,outside,neonatal randomized threshold trial,rct,2005,citation,before_search,1
+CD015898,Cardiac-surgery 1–2-unit transfusion cohort,outside_other,outside,propensity-matched cohort,nrsi,2014,response_text,before_search,1
+CD015898,Carson transfusion-threshold pilot trial,outside_other,outside,randomized pilot trial,rct,1998,pubmed_title,before_search,1
+CD015898,Cheema preterm-infant RBC-volume trial,outside_other,outside,neonatal randomized trial,rct,2021,pubmed_title,before_search,17
+CD015898,Chen 2023 pediatric RBC-volume study,outside_other,outside,pediatric comparative study,nrsi,2023,citation,before_search,13
+CD015898,Choi neonatal RBC-volume trial,outside_other,outside,neonatal randomized trial,rct,2020,citation,before_search,13
+CD015898,DeZern 2016 transfusion study,outside_other,outside,comparative study,nrsi,2016,citation,before_search,1
+CD015898,Dilutional-anemia single-unit transfusion study,outside_other,outside,prospective observational study,nrsi,2019,pubmed_pmid,before_search,1
+CD015898,ENSURE/Bosch single-unit transfusion study,outside_other,outside,multicenter randomized trial,rct,2021,pubmed_pmid,before_search,4
+CD015898,Endocarditis transfusion-dose study,outside_other,outside,comparative study,nrsi,2025,pubmed_pmid,same_year,1
+CD015898,FOCUS,outside_other,outside,multicenter transfusion-threshold RCT,rct,2011,response_text,before_search,8
+CD015898,FUEL,outside_other,outside,randomized trial,rct,2025,pubmed_title,same_year,1
+CD015898,Frank 2017 single-unit transfusion study,outside_other,outside,comparative study,nrsi,2017,citation,before_search,1
+CD015898,Gastecki single-unit transfusion study,outside_other,outside,comparative study,nrsi,2019,pubmed_pmid,before_search,3
+CD015898,Gob 2019 Choosing Wisely initiative,outside_other,outside,quality-improvement study,nrsi,2019,citation,before_search,2
+CD015898,Hematocrit-threshold trial,outside_other,outside,randomized threshold trial,rct,,unknown,year_unknown,1
+CD015898,Heyes single-unit transfusion study,outside_other,outside,before-after study,nrsi,2017,pubmed_title,before_search,6
+CD015898,Huynh 2024 single-unit transfusion study,outside_other,outside,comparative study,nrsi,2024,citation,before_search,1
+CD015898,Kaur thalassemia transfusion-volume trial,outside_other,outside,randomized crossover trial,rct,2022,pubmed_title,before_search,3
+CD015898,LIBERAL,outside_other,outside,transfusion-threshold RCT,rct,2019,pubmed_title,before_search,1
+CD015898,Lasry 2024 single-unit transfusion study,outside_other,outside,comparative study,nrsi,2024,citation,before_search,1
+CD015898,MINT,outside_other,outside,multicenter transfusion-threshold RCT,rct,2023,response_text,before_search,5
+CD015898,Ma 2005 single-unit transfusion study,outside_other,outside,comparative study,nrsi,2005,citation,before_search,6
+CD015898,Mallett pediatric RBC-volume trial,outside_other,outside,pediatric randomized trial,rct,2016,pubmed_title,before_search,15
+CD015898,Medvecz 2020 single-unit transfusion study,outside_other,outside,comparative study,nrsi,2020,citation,before_search,1
+CD015898,OTTOP,outside_other,outside,registered randomized trial,registration_or_protocol_only,,registry_only_no_pubmed,year_unknown,7
+CD015898,Olupot-Olupot phase II transfusion-volume trial,outside_other,outside,multicenter pediatric RCT,rct,2014,response_text,before_search,11
+CD015898,Or 2025 single-unit transfusion study,outside_other,outside,comparative study,nrsi,2025,citation,same_year,1
+CD015898,PINT,outside_other,outside,multicenter neonatal transfusion-threshold RCT,rct,2006,pubmed_title,before_search,1
+CD015898,PlaNeT-2/MATISSE,outside_other,outside,multicenter neonatal platelet-threshold RCT,rct,2018,pubmed_title,before_search,1
+CD015898,Prick 2014 postpartum transfusion trial,outside_other,outside,randomized non-inferiority trial,rct,2014,citation,before_search,1
+CD015898,REALITY,outside_other,outside,multicenter transfusion-threshold RCT,rct,2021,response_text,before_search,2
+CD015898,RESTRIC,outside_other,outside,randomized trial,rct,2023,pubmed_pmid,before_search,1
+CD015898,Robinson patient-blood-management implementation study,outside_other,outside,implementation study,nrsi,2015,pubmed_title,before_search,1
+CD015898,SAHaRA,outside_other,outside,multicenter transfusion-threshold RCT,rct,2024,pubmed_title,before_search,2
+CD015898,STRATUS,outside_other,outside,randomized platelet-transfusion study,rct,2023,pubmed_via_registry_id,before_search,1
+CD015898,Sharma 2022 single-unit transfusion study,outside_other,outside,comparative study,nrsi,2022,citation,before_search,1
+CD015898,TITRe2,outside_other,outside,multicenter transfusion-threshold RCT,rct,2015,response_text,before_search,3
+CD015898,TRICS-III,outside_other,outside,multicenter transfusion-threshold RCT,rct,2017,response_text,before_search,2
+CD015898,TRIFE,outside_other,outside,multicenter transfusion-threshold RCT,rct,2015,pubmed_title,before_search,2
+CD015898,TRIGGER,outside_other,outside,cluster-randomized feasibility threshold trial,rct,2015,pubmed_title,before_search,1
+CD015898,TRIPICU,outside_other,outside,multicenter pediatric transfusion-threshold RCT,rct,2007,response_text,before_search,3
+CD015898,Villanueva upper-GI-bleeding trial,outside_other,outside,single-center transfusion-threshold RCT,rct,2013,pubmed_title,before_search,4
+CD015898,Warner single-unit transfusion study,outside_other,outside,comparative study,nrsi,2019,pubmed_title,before_search,2
+CD015898,Webert 2008 transfusion study,outside_other,outside,prospective study,nrsi,2008,citation,before_search,1
+CD015898,Yang 2017 single-unit transfusion study,outside_other,outside,comparative study,nrsi,2017,citation,before_search,3
+CD015934,061 QuitMental trial,outside_other,outside,pragmatic postdischarge RCT,rct,2019,pubmed_pmid,before_search,6
+CD015934,Baker 2006 psychotic-disorder cessation trial,outside_other,outside,community-based RCT,rct,2006,citation,before_search,3
+CD015934,Bennett 2020 / Bennett 2026 digital-intervention pilot,cochrane_ongoing,cochrane_ongoing,randomized pilot trial,rct,2020,citation,before_search,17
+CD015934,Brunette 2018 Medicaid-beneficiary trial,outside_other,outside,community-mental-health RCT,rct,2018,citation,before_search,2
+CD015934,Chen 2002 psychiatric day-care study,outside_other,outside,non-equivalent controlled study,nrsi,2002,citation,before_search,1
+CD015934,Chou 2004 nicotine-patch study,outside_other,outside,controlled day-care study,nrsi,2004,citation,before_search,6
+CD015934,Chou 2015 smoking-reduction programme analysis,outside_other,outside,programme cohort analysis,nrsi,2015,citation,before_search,1
+CD015934,Duffy 2010 inpatient Tobacco Tactics study,outside_other,outside,general-hospital comparative implementation study,nrsi,2010,citation,before_search,1
+CD015934,Duffy 2015 psychiatric-inpatient Tobacco Tactics study,outside_other,outside,nonrandomized implementation study,nrsi,2015,citation,before_search,1
+CD015934,Evins 2004 schizophrenia trial follow-up,outside_other,outside,follow-up of an outpatient cessation trial,nrsi,2004,citation,before_search,1
+CD015934,Evins varenicline maintenance trial,outside_other,outside,outpatient relapse-prevention RCT,rct,2014,pubmed_title,before_search,1
+CD015934,Ganhão 2021 inpatient NRT evaluation,outside_observational,outside,prospective feasibility evaluation,nrsi,2021,citation,before_search,4
+CD015934,Hall depressed-outpatient cessation trial,unresolved,unresolved,outpatient trial,nrsi,2013,pubmed_title,before_search,1
+CD015934,Hasnaoui and Ramachandran 2021 NRT-use audit,outside_observational,outside,retrospective inpatient audit,nrsi,2021,citation,before_search,1
+CD015934,Helping HAND 1,outside_other,outside,general-hospital RCT,rct,2021,pubmed_title,before_search,1
+CD015934,Helping HAND 2,outside_other,outside,general-hospital RCT,rct,2021,pubmed_title,before_search,2
+CD015934,Lappin 2020 targeted inpatient intervention,outside_other,outside,pre-post system-change study,nrsi,2020,citation,before_search,2
+CD015934,McFall 2010 PTSD cessation trial,outside_other,outside,outpatient RCT,rct,2010,citation,before_search,1
+CD015934,Olando 2022 Kenya behavioral-intervention trial,outside_other,outside,controlled clinical trial,nrsi,2022,citation,before_search,2
+CD015934,Parker 2012 tailored tobacco-dependence service,outside_other,outside,pragmatic service pilot,nrsi,2012,citation,before_search,1
+CD015934,Prochaska 2004 inpatient tobacco-treatment audit,outside_observational,outside,retrospective chart review,nrsi,2004,citation,before_search,4
+CD015934,Prochaska 2006 return-to-smoking cohort,outside_observational,outside,prospective cohort,nrsi,2006,citation,before_search,1
+CD015934,STOP varenicline trial,outside_other,outside,general-medical-inpatient trial,nrsi,,unknown,year_unknown,1
+CD015934,T-SusC tablet-based sustained-care trial,unresolved,unresolved,trial protocol,registration_or_protocol_only,,unknown,year_unknown,2
+CD015934,Wye 2017 nicotine-treatment implementation trial,outside_other,outside,clinical-practice-change trial,nrsi,2017,citation,before_search,1
+CD016085,CHASE-MT,cochrane_awaiting,cochrane_awaiting,registered trial,registration_or_protocol_only,,registry_only_no_pubmed,year_unknown,1
+CD016085,CRISIS I,cochrane_awaiting,cochrane_awaiting,registered trial,registration_or_protocol_only,,registry_only_no_pubmed,year_unknown,3
+CD016085,ENCHANTED3/MT,cochrane_ongoing,cochrane_ongoing,adaptive-platform randomized trial,rct,,registry_only_no_pubmed,year_unknown,2
+CD016085,HOPE,cochrane_ongoing,cochrane_ongoing,multicenter RCT,rct,2026,pubmed_title,after_search,15
+CD016085,INTENSE,outside_other,outside,registered ongoing multicenter RCT,registration_or_protocol_only,2024,response_text,before_search,3
+CD016085,INTERACT4,outside_other,outside,prehospital randomized trial,rct,2024,pubmed_title,before_search,1
+CD016085,Matusevicius 2020 BP-after-EVT study,outside_other,outside,multicenter registry cohort,nrsi,2020,citation,before_search,1
+CD016085,Mistry 2017 post-thrombectomy BP study,outside_other,outside,retrospective multicenter cohort,nrsi,2017,citation,before_search,1
+CD016085,Sharma 2018,cochrane_awaiting,cochrane_awaiting,single-center randomized trial,rct,2018,citation,before_search,1
+CD016085,Stepanchenko 2026 thrombolysis BP trial,outside_other,outside,single-center randomized conference report,rct,2026,citation,after_search,1
+CD016104,ANVIL/ALCHEMIST EA5142,cochrane_ongoing,cochrane_ongoing,phase III RCT,rct,2026,pubmed_title,after_search,14
+CD016104,CTONG1804 neoadjuvant nivolumab study,outside_other,outside,biomarker-assigned phase II trial,nrsi,2023,pubmed_title,before_search,1
+CD016104,Forde 2018 neoadjuvant nivolumab pilot,outside_other,outside,single-arm phase II trial,nrsi,2018,citation,before_search,2
+CD016104,Henick neoadjuvant atezolizumab-plus-chemotherapy study,outside_other,outside,single-arm phase II trial,nrsi,2024,pubmed_title,before_search,1
+CD016104,IMpower030,cochrane_ongoing,cochrane_ongoing,phase III RCT,rct,2019,response_text,before_search,2
+CD016104,LCMC3 neoadjuvant atezolizumab study,outside_other,outside,single-arm phase II trial,nrsi,2022,pubmed_title,before_search,1
+CD016104,NADIM ADJUVANT,cochrane_ongoing,cochrane_ongoing,phase III RCT,rct,,unknown,year_unknown,2
+CD016104,NADIM neoadjuvant nivolumab-plus-chemotherapy study,outside_other,outside,single-arm phase II trial,nrsi,2023,response_text,before_search,4
+CD016104,Wood perioperative pembrolizumab study,outside_other,outside,single-arm phase II trial,nrsi,2025,pubmed_title,same_year,2
+CD016104,neoSCORE sintilimab-plus-chemotherapy trial,outside_other,outside,randomized phase II active-duration comparison,rct,2023,pubmed_title,before_search,1
