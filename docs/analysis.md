@@ -72,6 +72,18 @@ current cited excluded study lacks a curation decision, a curation row is
 stale, a category is undefined, or the RIS join does not produce exactly one
 reason. This analysis is descriptive and runs no statistical model.
 
+## Cochrane review search dates
+
+`data/curation/review_search_dates.csv` records the final literature-search date
+of each of the 20 Cochrane reviews (2026 Issue 6/7 versions), taken from the
+"Search methods" sentence of the review's PubMed abstract and checked against
+the published review. Each row carries the review DOI, PubMed PMID, and the
+quoted sentence so the date can be re-verified. Two reviews (`CD012751`,
+`CD013776`) state only a month in both the abstract and the full text;
+`date_precision` is `month` for those rows and `day` otherwise. These dates
+support classifying chatbot-cited studies outside the Cochrane included and
+excluded sets as published before or after the review's search.
+
 ## Cross-review role consistency
 
 `scripts/analyze_role_consistency.py` measures replicate-to-replicate randomness within
