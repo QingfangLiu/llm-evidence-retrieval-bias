@@ -84,6 +84,57 @@ quoted sentence so the date can be re-verified. Two reviews (`CD012751`,
 support classifying chatbot-cited studies outside the Cochrane included and
 excluded sets as published before or after the review's search.
 
+## Classification of other cited studies
+
+`scripts/classify_other_studies.py` describes the chatbot-cited studies that are
+neither Cochrane-included nor Cochrane-excluded ("other" in the paper). Run
+from the repository root:
+
+```bash
+python3 scripts/classify_other_studies.py
+```
+
+The script reads every row whose `ground_truth_status` is not `included` or
+`cochrane_excluded` from the 20 match tables, deduplicates them by review and
+`canonical_candidate` (699 clusters, 2,373 response-study mentions), and gives
+each cluster two independent labels:
+
+- `cochrane_status` collapses the per-review analyst statuses into how Cochrane
+  saw the study: `cochrane_awaiting` and `cochrane_ongoing` are validated
+  against the review's own "awaiting classification" and "ongoing" RIS
+  exports; `outside` covers every identifiable study in neither list (all
+  `outside_*` and `invalid_*` statuses, whose finer sublabels were applied
+  unevenly across reviews); `unresolved` covers citations that could not be
+  resolved to a study.
+- `design_category` maps the free-text `design` string assigned during
+  matching onto Cochrane's eligibility vocabulary: `rct`, `quasi_rct`, `nrsi`
+  (non-randomised study of interventions, including observational designs,
+  case series, and single-arm studies), `not_primary_study`,
+  `registration_or_protocol_only`, and `design_not_stated`.
+
+The artifacts:
+
+- `data/curation/other_study_design_taxonomy.csv` defines the design categories
+  and their boundary rules (randomisation wording wins; comparative or
+  controlled wording without stated randomisation is `nrsi`; publication form
+  such as conference abstract or retraction does not change the design).
+- `data/curation/other_study_design_curation.csv` records the reviewed category
+  for each distinct `design` string (300 strings), with a note where the
+  decision was a judgment call.
+- `data/analysis/other_study_classification.csv` lists every cluster with its
+  original status, both labels, and the number of response-study mentions.
+- `data/analysis/other_study_category_counts.csv` cross-tabulates
+  `cochrane_status` by `design_category` in long form, with `all` rows giving
+  the design totals.
+
+The design category describes the study, not its eligibility. Nineteen of the
+20 reviews included only randomised trials (CD000510 and CD001452 also accepted
+quasi-randomised trials), so for those an `nrsi` label is a sufficient reason
+for the study to be absent from the review. CD015898 included non-randomised
+studies of interventions, so its `nrsi` clusters cannot be read that way. The
+script fails if a design string lacks a curation decision or a cluster carries
+more than one status or design string.
+
 ## Cross-review role consistency
 
 `scripts/analyze_role_consistency.py` measures replicate-to-replicate randomness within
